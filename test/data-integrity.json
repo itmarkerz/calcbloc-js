@@ -1,1693 +1,2181 @@
 {
- "generatedAt": "2026-11-27",
+ "generatedAt": "2026-12-26",
  "files": {
   "us/2026.json": {
-   "sha256": "2299242fed8d61acae78622fed8e60b2d73d7c0f9038209edb22e5366e95f29d",
+   "sha256": "460969c57c4db092a9427cd786b6678dcc45bf6e4289d07438296c2f2cc6bb2c",
    "rows": 283
   },
   "us/2026/al.json": {
-   "sha256": "669b3d0082fae797977178780eb67ceccc7cff36c4fefb338056633c98377d4c",
+   "sha256": "cd0b15f9f3f67b7054cc0e97dc57993812e836dbce794e9eeb03769b502a6942",
    "rows": 47
   },
   "us/2026/ak.json": {
-   "sha256": "d64de4719aeab318158a3eb98ba9f0fe02b8ee1dcc63152edf2bfa992f56b3c5",
+   "sha256": "0be97c1e41d9843aea5ee80ef3663870dd9923f49f63881a6c7678d27976c280",
    "rows": 25
   },
   "us/2026/az.json": {
-   "sha256": "53a9074e275e641378058d3207d6991ff7d5169e2a4887ff9f4c6c899e5b7d0a",
+   "sha256": "688f26a06aa15f181323d06445e08f995fbcf01c4c96f9d2869e72806b4c24ad",
    "rows": 26
   },
   "us/2026/ar.json": {
-   "sha256": "0c77003866245157a5b866e41ce03c51cae802aaff7af38679c6f1e19f0e2bfd",
+   "sha256": "650c7038ca6948d092d7b0e81f1cab377b8cb3aae64c9296bf0b7d0f9d3e8f9b",
    "rows": 39
   },
   "us/2026/ca.json": {
-   "sha256": "3ab6df8fb41a4882c878b6fd2e90f6781b88aedcda523d0d27734e03f67ba904",
+   "sha256": "d740732ea1634de49df3ef4739555d4e4ab8c5970965c272649c06ecd68914cc",
    "rows": 71
   },
   "us/2026/co.json": {
-   "sha256": "c7490b29cf1be64a8dbb0e066b3ac364600ac20a958f2026fd5e2ccee8264270",
+   "sha256": "1ba9e12e6a872cad87f8379bbc45f4de2f3fa6f7d5369205d3c4393f18ce0dfe",
    "rows": 32
   },
   "us/2026/ct.json": {
-   "sha256": "221cc869ac1ac06c4ee1e2356a0ccd7c6db4ab09c91309d6aa0cf2e54effa47b",
+   "sha256": "1e5cf3f4b494c5779011c75089c58408fd6ccb2d9a61015e14a07a276f0c4335",
    "rows": 68
   },
   "us/2026/de.json": {
-   "sha256": "8d06cdcec986904814c6f1c48e3bead03f710d8308cb0a9fd7288fda3028b972",
+   "sha256": "0977c5469319da94d368d8ca82ae666b8ecd40abd899e9dc793dacfbf90e55c7",
    "rows": 38
   },
   "us/2026/dc.json": {
-   "sha256": "0868c672eb0fe006d9d47d02a08211ae2ed55b59ddca42d6feade00fb2e0b6af",
+   "sha256": "ce48ac1cd95426f02a8ed52759f40e305edc1ae4da2e1915fac9c3db48442e99",
    "rows": 42
   },
   "us/2026/fl.json": {
-   "sha256": "70648721e5b398e1e53b3e105c2949d5962afde52c91adeb0db5c12b55842966",
+   "sha256": "b5da81f3afc0d778c767c31eb062a14ea16ba7d8784bcc60baac2840d7b6bdc8",
    "rows": 24
   },
   "us/2026/ga.json": {
-   "sha256": "1239c1669e30b201a770f5775da62db5caafd5fa5b82ec233badd38388733e97",
+   "sha256": "bf2d6529eef41c35506004f282ab0ecd3e5dbb2dd14b60a8c36cf358f6a70a03",
    "rows": 35
   },
   "us/2026/hi.json": {
-   "sha256": "98f258bf232d87fec4117dfd5a33ff61275caa37dee128fa8abc53403c58c370",
+   "sha256": "28ef6f2e3d412624d32bba808bf59f2f515156449c96cf7fd1944da9e5e803ca",
    "rows": 64
   },
   "us/2026/id.json": {
-   "sha256": "805984184e532a031720b9f7c0942fac45a0d3e9f397e2e306746fec68ee330a",
+   "sha256": "975a4ff5d0b97e0d5329524f672894bea3ec98306797e2bb484f60b65ed405b7",
    "rows": 26
   },
   "us/2026/il.json": {
-   "sha256": "1c1e2d5a64a5205968229130558d4072bd8c5a0118094c9a517a57b1638cbb5f",
-   "rows": 31
+   "sha256": "4a558a2a81a19bdfa1aedf885e9ef845b17c9852984a98fdcd2bcd9b35583fef",
+   "rows": 30
   },
   "us/2026/in.json": {
-   "sha256": "e2235138ff1297079d6ad586f4d9030e5495ea8794199d526ffb686ca3fd65b9",
+   "sha256": "580174346e00edb4868bd6dc3ac0815191476048bd0b38e24485ba5b66611223",
    "rows": 114
   },
   "us/2026/ia.json": {
-   "sha256": "aa25ba0cbcc6ed969719207cebe6f831e27779d9bc3a63a4c94136a5f6926636",
+   "sha256": "5b2f4797859c27ab0cb1f31d15a449257de6919305d48432eaa2cb83900eddd5",
    "rows": 35
   },
   "us/2026/ks.json": {
-   "sha256": "f5818447ec532bf28c2c1ac6b1635c73df9b48e369ce8872cbdd8ae49c7ae1ff",
+   "sha256": "e81b0481cf472a3262cc2f38c24a80a8bee3d5d8da14930865ff211ebcf9890c",
    "rows": 34
   },
   "us/2026/ky.json": {
-   "sha256": "c6afdb368af4b5d501f96d0b54b009e211d7b581aaf83924a5a240558ebfef1a",
+   "sha256": "6eb5abbf72fdcfc1c84bf83edf0675b5363db4f6c5e4c388145489998d6e4d3d",
    "rows": 38
   },
   "us/2026/la.json": {
-   "sha256": "3513404323816109fa573a6114de0d283b6aa0592e2b7c2af7418730b1d2303b",
-   "rows": 25
+   "sha256": "e5433d162be6c5e06a04a9cb6bad05822b888a440d836fdb31f94ed812d9c5ff",
+   "rows": 24
   },
   "us/2026/me.json": {
-   "sha256": "e05ca5183a0bf86c7e32b54c5c5cd413d482f5d34de4645bedcb9e4e2666c3eb",
+   "sha256": "233523c7686aabd770d728acc723c9b5cb3480b33d55ee7f180309fa1cc2a959",
    "rows": 46
   },
   "us/2026/md.json": {
-   "sha256": "0c5501385a99b41562c44ab6a57773d24f6a6ea29fd29b636bf55d59d3df1b6e",
+   "sha256": "eb7f8355d58bd6059040b13e0d56d404577e735db91894f2a1e95e21255af9f4",
    "rows": 87
   },
   "us/2026/ma.json": {
-   "sha256": "0d65a59ec1154668882b761391e6b04ee04aa8064aaac4eff918ce052081c49c",
+   "sha256": "9d1217ed32c70f06b7a81114b263c7a6a6dfb607ecfabb6bc57f066b5bbfe44a",
    "rows": 31
   },
   "us/2026/mi.json": {
-   "sha256": "ead12512e449656dd709745bc6210803cae12e9e00b3b3bcf8a3c1720b4303ca",
+   "sha256": "3bd21fac84badbce5ded76cd36d32119017c79aab4c9f35e49c4e820abfeff2c",
    "rows": 30
   },
   "us/2026/mn.json": {
-   "sha256": "7fd72e4464ee2cf802ceb7e045ab312af754f292b4c86ffaa1a36a1ce1f83121",
+   "sha256": "4684e74f038d02b151d08e7fad653fb221682e8321e16ded703581d697abf1f6",
    "rows": 52
   },
   "us/2026/ms.json": {
-   "sha256": "c9bdbeaa2b23ab6788a085dba6bdbef6860c6c8494138ca34c834308c12f7b2a",
+   "sha256": "fa490c08e984ee1706f8e3f3f12cfd60f5b922855dacd1c11db695dfe8ed7e2b",
    "rows": 36
   },
   "us/2026/mo.json": {
-   "sha256": "3edd0504749fba0dd2a0677a35806987a835a909f3ace607c46b2332b0ef0201",
+   "sha256": "a8767ee277c69e5464443272ae479a43137a90d588877205a4f2fef1cac9e572",
    "rows": 32
   },
   "us/2026/mt.json": {
-   "sha256": "3c3b4e41dd5e5fab420d66691543b61c8be892769fe7703d4a4a050629d75eac",
+   "sha256": "54f9ece79e86c9f93ddd6ccb62733de7e00d6ab3fb8558410edc45bc9e01a70a",
    "rows": 31
   },
   "us/2026/ne.json": {
-   "sha256": "d76dbf457acbf0166fc518ce146da703fd6d8576663de7b3a7980adc7aa93e7f",
+   "sha256": "e07113d8482ca1facaa94c157e1ecd3e05bde2d442b9f866e885c8030e40889f",
    "rows": 36
   },
   "us/2026/nv.json": {
-   "sha256": "6de525e36a2d65a9cde58f1d50e6bdac98788721d08130c8fa856bca6e1fa1a0",
+   "sha256": "bc00500f94ffe24ce2582d584df5dedec6c6d07c07fa9bd8d91216656b7307f2",
    "rows": 25
   },
   "us/2026/nh.json": {
-   "sha256": "dc19f3beb26e3506ab3ff68146bc17e35b9959d73898febf6acdfbac8eae9be8",
+   "sha256": "41a50022b7df11285c30f491487cfe409612729a13252f8c68b4c3e25ebf5d16",
    "rows": 13
   },
   "us/2026/nj.json": {
-   "sha256": "1f78952fad8fa2c518f637bc0a50f5e836f1dd990f4602e50b60e0d407de107b",
+   "sha256": "44636e1783720a347f49e4003d06d9bf73ece30a28025686a5b8b277b42ebe7c",
    "rows": 63
   },
   "us/2026/nm.json": {
-   "sha256": "ec7cd4f41e820f9762d54a8e5810dae6d39ea97fc7b7cb0d5522371d5d729cfb",
+   "sha256": "7d3843620bec38b869402dc5671e590dabc6c14570114423050cc450576ffff1",
    "rows": 37
   },
   "us/2026/ny.json": {
-   "sha256": "e7556249a4bf11d6ecb08b622c07b27bf7f2d8cadc518df67c11d7d508aaca42",
+   "sha256": "d974c13e70413d8b5582d6a9316e8beb59fe6264f41b6c2df6e9a6a9f00ecdc5",
    "rows": 75
   },
   "us/2026/nc.json": {
-   "sha256": "94bfa346a886eb279f8f9db69f545dfb8e36739156eea2687c2e2b6b11440f03",
+   "sha256": "a264a11d2e80eb63da9935031172f4d754af0f62d4f5c5ca24161ae38dbe6a79",
    "rows": 33
   },
   "us/2026/nd.json": {
-   "sha256": "87d08735c673971e84f3d62ca6316f52cdd692a6047c2134f7b160ff6e889480",
+   "sha256": "9ffa716aa08105d6a75dedb4d7da659af1e71962eae65e586b7b0fe13025a88f",
    "rows": 35
   },
   "us/2026/oh.json": {
-   "sha256": "4e4616e274528f9e3697262ae784e30a639f8bba7b5f26cf7c724a4be55825df",
-   "rows": 66
+   "sha256": "09735a03d0ffc70b0e6bc1f13f79425071fa8dd6a77f9c56d07c3eccb4342e73",
+   "rows": 67
   },
   "us/2026/ok.json": {
-   "sha256": "1199a443bc868d64f47998c75162be019081bcaa83da6ff2f744ba85ec07aae2",
+   "sha256": "5b936e38676ee64255e67157a113e95e8cf48f102fd99f353f193a62d743de68",
    "rows": 38
   },
   "us/2026/or.json": {
-   "sha256": "e0f38f441edb4e18006b1f1a8df3fbe7289d04e878c8669da6df7cdc209e320b",
+   "sha256": "80bd37ba216819fdcc4913608371129499853b461365d0098fd31d11c70b957a",
    "rows": 51
   },
   "us/2026/pa.json": {
-   "sha256": "1a7ff6402add215e9eb35288efb21dcec7e2571d036ad70f226ddf1c09724fab",
+   "sha256": "a5dd4ab575dc6a12f7933ffe43d72fa8446b588b6412d6ebd6e00e2bbeaefbb7",
    "rows": 53
   },
   "us/2026/ri.json": {
-   "sha256": "70059cd7a29c41919817213688063c02ed06c5e912311dc4ed2796ed7d5171e3",
+   "sha256": "2cf9d8733b6754ccd554527c807ef1f8889b9c5434c9306ab1c4bc7c1d3a6c38",
    "rows": 32
   },
   "us/2026/sc.json": {
-   "sha256": "12084488629f801f86a3e25389779f72a74549a96b65913a4c64efc8175de942",
+   "sha256": "48fd4b335fc71a4038e511e6c113f90b900c5eac14ae7bc3ae83a4f14b3a2bc5",
    "rows": 32
   },
   "us/2026/sd.json": {
-   "sha256": "97fe80716b58df499ed35029df62b06a7191d1447691be96556753a0b8304162",
+   "sha256": "f87a9e51ce92c2d0524b860c4149e6040f11f39e3901a0152966b3dd3e9aeefb",
    "rows": 24
   },
   "us/2026/tn.json": {
-   "sha256": "def0db742624b14b6371032ab516cafe58b7a0a344578668c39692f20fbcaa12",
+   "sha256": "0db63cb4cea19aa84e6a6401a2e52d4a7b60587140296a59143564e4baad2021",
    "rows": 23
   },
   "us/2026/tx.json": {
-   "sha256": "20339ea479d47d1800366c62fb6daf6042bb0c46f4e44925df5fd2b4c897f10e",
+   "sha256": "830088ca111b24b78c73f3dc4bb3072207a3818eafb3af73e9f778e80672950d",
    "rows": 25
   },
   "us/2026/ut.json": {
-   "sha256": "3ca691d5741273d223964d15ee61f9d1dff4bcff7e76722eae17a1579e9405ed",
+   "sha256": "d8c2b8ec175c309a50c070f59eef7add67f989fe228a1c3ea8c29ed07ffba3fe",
    "rows": 18
   },
   "us/2026/vt.json": {
-   "sha256": "722b6cac55b43a58bd0701286c426b30341ffccfbbd24db8b968766f8c7884f5",
+   "sha256": "a2bd19cd4f84096a61cf8cf2561ac67547d53fca1bf303d51761c97f58babfa5",
    "rows": 30
   },
   "us/2026/va.json": {
-   "sha256": "6d6357e6f8faa8ac0c48aea88bc9e65476037acdda643928e862b0bd95e015ed",
+   "sha256": "0e572c964910ba5ac9719f8a2d72759d382d4083a81d6cacc833debcbb119039",
    "rows": 38
   },
   "us/2026/wa.json": {
-   "sha256": "3441fd273330178bbd38378947bdf89137871e11b21997dfeb88f1748952ea2d",
+   "sha256": "c58f10e4adc9abd4d1dca0d8859016535633d5945e756e3df31c7e37a87b385f",
    "rows": 37
   },
   "us/2026/wv.json": {
-   "sha256": "7d1f5cbc4a152a1484a29a844c13d91d6599045c25adb4a439c25253853b6c2d",
+   "sha256": "230e04e70a81e93b279fcb07e929a852c73b3833380b5cdcb16070ae650f046a",
    "rows": 36
   },
   "us/2026/wi.json": {
-   "sha256": "7788ee1cfb4bf886934a10e07bc414631e49e21d86ccb2864e05f5d86e17caf6",
+   "sha256": "dae2ff2b927e79810a391927427c3dde235f67a7e9f269ffbe5203b069215e6f",
    "rows": 41
   },
   "us/2026/wy.json": {
-   "sha256": "900f14ccb3d352a7c340f61a08793ae6863af0c1a40ff8f6a3e0e5b2763561fe",
+   "sha256": "1c1ef2679c706f8a32e9fa2a6a8f7fe6abaf5876a26008b48f029a26433c125b",
    "rows": 18
   },
+  "us/2027.json": {
+   "sha256": "72e284e43c0b82f447823efbd1ba11e06c1e2ebca3ba1f29c66141bc8d969deb",
+   "rows": 82
+  },
   "uk/2026-27.json": {
-   "sha256": "d85dcbda07417155abcaa391235663e1d3ab813f8da764c8e73f3f4c41b959cd",
+   "sha256": "ad45380d7ef6eaef4c2b1a5843d085658e449edd2fc84d97ad73f271d9c37c8f",
    "rows": 332
   },
   "uk/2026-27/scotland.json": {
-   "sha256": "b64954df73ef5d8e38d1a2291d8bb3a02990b93191b5252595e705a00d7dced7",
+   "sha256": "3e31931a6de91e862a0b3865f898f1f4f48ac00cdb3d4ca364f9e03621d30f16",
    "rows": 43
   },
   "uk/2026-27/wales.json": {
-   "sha256": "9a5058be18b0175a453a2e487c6c4faa24ca8a04670d4b6e40d543e31a47b6af",
+   "sha256": "bde94698a404540c10f602ed5675526cca2273308bd3af39a39588e5cff43ef8",
    "rows": 43
   },
   "uk/2025-26.json": {
-   "sha256": "db540aafd9d8fec46cbd69c3e278fdfd282e28c799252c29470e98e0bce8ce4f",
+   "sha256": "df4429cf5b4b8c6f6d7305445b1f0db86333192ead3caa98fbfd58ee5b279456",
    "rows": 76
   },
   "uk/2025-26/scotland.json": {
-   "sha256": "95d248f390170eb2bfe87aa1c50857b676a1c14826392db8bb21de1655b7aa3e",
+   "sha256": "122acbafbb7c7ee486a8d0accf89a8b3f07c8cf1d6c549eb10d2b9eb3dd0b825",
    "rows": 9
   },
   "uk/2025-26/wales.json": {
-   "sha256": "7a99a3e582464ec1b2ad802864ebf4471b1b47e396089941a73e30993a63bd66",
+   "sha256": "10fc72872a826291c23a4d9578f8eb0be2c988d159e09eb0c5429ba216f6620a",
    "rows": 6
   },
   "australia/2026-27.json": {
-   "sha256": "95f04be47e6d78c6baaa19abc1ee5cec20cba7e510044f6acf401f8d09a8a74f",
+   "sha256": "48ba6b43653b58cc018d3d373baf5c1915039a2664dff0c3d4d104f6450829d9",
    "rows": 351
   },
   "new-zealand/2026-27.json": {
-   "sha256": "cc83ea79da788cf6a7e911e6004f142b7e1356e441812a4404bdb954d5b33f7d",
+   "sha256": "fecf4a84c781007024cfc1256b6a65ba528a4591f27bfd362bd8af521cbef3ea",
    "rows": 196
   },
   "canada/2026.json": {
-   "sha256": "a99c24f8958651a2e414b2a8614a8351b32eb33cf444f0aae94af6816f3684a4",
+   "sha256": "8dd042bbfe00a408f02320da2d2190e72f6dc3739389c6fb338d828b328c4701",
    "rows": 275
   },
   "canada/2026/on.json": {
-   "sha256": "4660cf26b076fb379d84c21b8e22959b6dbcf8e97a863f8bdda0fad5a4c78cd6",
+   "sha256": "0b7f72de972ecd5e3ccb511e26dc1cc9b29c2a85fc0e58a41f78d13e4d32ca0a",
    "rows": 65
   },
   "canada/2026/qc.json": {
-   "sha256": "9a89c725d6ae1b762f792bb847b623182e83a24f83d3cce2da2e295feb1e9464",
+   "sha256": "9bfe715f884f7496c3e728607b6719c36054ef5fcc3e9b00baf584db1fce60ea",
    "rows": 39
   },
   "canada/2026/bc.json": {
-   "sha256": "5d73cbca52297b888632399ecc36d62f3f3cf49917a1b130e86c6b3db4401514",
+   "sha256": "fef35c82042e2bf46b06f53840d6fc8509e47f184e4de3422c93f57430d25837",
    "rows": 36
   },
   "canada/2026/ab.json": {
-   "sha256": "9176feb3cfdc471f2150cb5164dfa5c03045310836857972c9a3a2d4c9b7e7a7",
+   "sha256": "e6af4cd91ea7334fafea907343e10f379c40af99fded427727aeaba67b32b1d7",
    "rows": 19
   },
   "canada/2026/mb.json": {
-   "sha256": "7a1f5ccce82ea242af18c17c8c3974f460a31fd7d5898a34b412cc2a30a74666",
+   "sha256": "d8f65ef44954305266c0373ddffc27e80bf32b294f4b45d286a3fce990c619bc",
    "rows": 24
   },
   "canada/2026/nb.json": {
-   "sha256": "6ed978a2096b4fd73ee56066949e9ce98f6d9ffc83f159aaefbfe4d53d45c37e",
+   "sha256": "8651ceea41741d01088bd2b8de5c7f1a3afcaaa76d2caef9a664ed0963de96d9",
    "rows": 12
   },
   "canada/2026/nl.json": {
-   "sha256": "aa7a09dd98e59898c8802ffa50204f15398d684efaebcb91252390e9cebdd53b",
+   "sha256": "9cd49dd5fb2c575f06095d47b5c3fceb7edaf4f54156f2855a83db9ac57e611f",
    "rows": 20
   },
   "canada/2026/ns.json": {
-   "sha256": "ca795461c332aedadf6156e80b4560c5f8834a8aa681f094880dd32f3b1f7462",
+   "sha256": "7e33110e80ca39a5b235524a2d6956f05bca8fc9b76c525a96806a6e77c88191",
    "rows": 16
   },
   "canada/2026/pe.json": {
-   "sha256": "5011f80e6d58ef9715c8fe5e16e5592f85d6f865357e32ad9891c7df55290110",
+   "sha256": "312ae9ff2ea9b4ab8b2b598c160e0988bc9b451e0b642b510b1b9c20a9ba4ad6",
    "rows": 14
   },
   "canada/2026/sk.json": {
-   "sha256": "6f926a97040a3f3b119549281038c17683e3f0599ea98a48a00609e80d803d3e",
+   "sha256": "44bc0141c5c448374b151b626e9eb6a2f5c878a7f338b3778574139278bcb31f",
    "rows": 16
   },
   "canada/2026/nt.json": {
-   "sha256": "d260692e192799c35964a851c53188c9d7c226b73ca3225c5ff0cab7eafe21c2",
+   "sha256": "a37992a7a2ef00e3b5bb11ca7594f969d7ceac7068da3f5c5329c66eae8c31fc",
    "rows": 13
   },
   "canada/2026/nu.json": {
-   "sha256": "6976044139e0ea16bf432aaba73e784bbcd0bf1247cea22613d94eb772d94c6e",
+   "sha256": "8a371ad59704140d5db4b6f2881ce86bd3a5e5b37dec07320079522937373c05",
    "rows": 13
   },
   "canada/2026/yt.json": {
-   "sha256": "b7ccfdd8b07b0147651b2403a81f52af6fe3c8acf7bd4c0c2c5c502637611f1c",
+   "sha256": "37904f73aed263bd011fa4dff0b194108f6a4fef86be47d51bdcfef88199bd3d",
    "rows": 17
   },
+  "canada/2027.json": {
+   "sha256": "690cd25e699090fc89546309896b35fc77f3448a5398d8f4eef2eef07fb55380",
+   "rows": 259
+  },
   "ireland/2026.json": {
-   "sha256": "2aebd5d456b8d99fc175506876812c33fbdab67b786b77d90cf550c23326bc7d",
+   "sha256": "918d00378d9ee5ea3efaa6c3be4b8cc7d957c010bb38942273c1b6857470769c",
    "rows": 240
   },
+  "ireland/2027.json": {
+   "sha256": "6281637845812536c998731e447a46a3334fd19d01e6710faf02c4578170a23c",
+   "rows": 25
+  },
   "india/2026-27.json": {
-   "sha256": "5bc9aaa79cd503156112e76e80fb20fe1a959b9fa6ff8af1bfe61374ebc4d227",
-   "rows": 397
+   "sha256": "2d4860885f00ed8aab58039ce6eaf8206c3c2591d6a802b4759006bc7b1927f2",
+   "rows": 398
   },
   "germany/2026.json": {
-   "sha256": "f5f35c0b5b0f4293d58b206a47a1a4e212ebb08e1d79c760587a4cb4cb094098",
+   "sha256": "f93dad88d359880f3390b4064a5dc21d6ce318f02b4bcfbcd174f9033f9a58a0",
    "rows": 326
   },
+  "germany/2027.json": {
+   "sha256": "e5d7919982d3442aa1f7c164ca9e0cfddf9f337d065f83dab895ef88a5588862",
+   "rows": 96
+  },
   "spain/2026.json": {
-   "sha256": "3b66d2b8aab52c941bc9b61245eb0c6734420fc3647a0ee5a3b86f9906bd916b",
+   "sha256": "5968a515633f28b63287ca663e613b107368837cf7f608f1a9ffe19fbc876779",
    "rows": 379
   },
   "spain/2026/md.json": {
-   "sha256": "cd335a28edd3820767d342782c70dce271da5148575572778d942a167b30a854",
+   "sha256": "0f1763a5db90d7031759bd168554869d3b2a76b23f7fdb87284e2024214d7f7f",
    "rows": 17
   },
   "spain/2026/ct.json": {
-   "sha256": "eb052c8c560c525bfa40b1ad8f84dd4113816e7fb3d77c20e9eadaffaff39fce",
+   "sha256": "d6ac04f02e9aee1114ab9907acaa607fcf6448ed2c2fa200b653b0750bf46a31",
    "rows": 33
   },
   "spain/2026/an.json": {
-   "sha256": "15a8be68e98758b2c384b2ad0a231224849d141e1c5d6d11be9ea9fffbc56d7a",
+   "sha256": "8491276a4e07729b865819a96fe833a3f4a4d08fbf9778fde2d3374f735c9fce",
    "rows": 17
   },
   "spain/2026/vc.json": {
-   "sha256": "09e735314bc9af5d128539f63db319a4e280896ae65ef9a413db6cf93a1be997",
+   "sha256": "3a243622c970fbe6ad94237fd7b7d5cb992fbeb081366c4c3fe67964849b1572",
    "rows": 24
   },
   "spain/2026/ga.json": {
-   "sha256": "d1cbc079e6632bbc1ab43a18630a7ef98b61ecd81cdf26544c0814ec432c77ed",
+   "sha256": "5ca8ddb1b7cbbfd396659d96ea99e7f5186113f073125e15908a07c214cbf801",
    "rows": 17
   },
   "spain/2026/cl.json": {
-   "sha256": "3eb6e6bc0999ba16fe9152c3f06c1ea5db527c2658566c8f1568bcc690d535f5",
+   "sha256": "5161657a7ef3b362f959bf3683bb25639f210f62bf5826aad9588482cc3863d2",
    "rows": 10
   },
   "spain/2026/ar.json": {
-   "sha256": "e2455c9e7433f2331356d4f9e3c24660332ed1e227ff56ee4d5988e0bbc76b61",
+   "sha256": "dc25fe41dbdd397c118c3dbe778661a2454e4d70580d464fab1c864c3471221e",
    "rows": 17
   },
   "spain/2026/cn.json": {
-   "sha256": "6b34b661a93e30985cb59f62c5346fa17d2cb0e791fab11b775eeadd8f9dd226",
+   "sha256": "d561278154e984074e9c32e52207516bdfc1ffed1cafd3221f6e3992fdce1bd8",
    "rows": 26
   },
   "spain/2026/cm.json": {
-   "sha256": "cda2d9c663b634bb20e7954d506a4cb64277ee879ae3cd0c13466da1379c2380",
+   "sha256": "ef42e7fa0cfdcda6b1cc76be508ffebf0d5e6a926380c0b2d6791aa16906a572",
    "rows": 10
   },
   "spain/2026/mc.json": {
-   "sha256": "a9b70ea330951f386759bc1a139d66d60bf6b7513f8337a74cb9ced3f238373a",
+   "sha256": "febee5e462d8e02b9a89eddec26c2ac38a6a12798db148730d3fa767c74a624d",
    "rows": 9
   },
   "spain/2026/as.json": {
-   "sha256": "6874352f3c0e2936b33b572f2e1a6f4585ec82c21d9fc4dd5d86604c17caed99",
+   "sha256": "a8886571e2e7250834b36ab8a88cd5896c3cf0485f3b93dae6b492463b92f8fb",
    "rows": 20
   },
   "spain/2026/ib.json": {
-   "sha256": "51410d02fb5b914e6bc426580ec8af43207569d259bbecf64297ac3c49a4b13d",
+   "sha256": "e2491650bbc8fba8aa9cc7b8db86f7d8e0e746f065cdc13b22e57afa3f54c143",
    "rows": 31
   },
   "spain/2026/ex.json": {
-   "sha256": "c51bee819c05d184bbac2da5f042dbb64fab2f328addb5e8a7217416bd4eaddd",
+   "sha256": "090dd9d8729f20ec092556f8250c70c56dbd5f0b4865dc0605a6bae47ccfd62f",
    "rows": 15
   },
   "spain/2026/cb.json": {
-   "sha256": "8b81ca0fc18a620ffd5b135b6316dbd258a167bf83fc24db3aae2cb17e3b3362",
+   "sha256": "21323af8663621fd38de04fe5ea261dd398fad46259cc98baab0b4b3298447d6",
    "rows": 12
   },
   "spain/2026/ri.json": {
-   "sha256": "5ef8f212515a3bc684cc9341da81248e799eb20d2653b62e091e24651cdf6c5b",
+   "sha256": "ed939123e4985569a456dcf7c89efc7f9adf78ebc3a17cc6655f288e068b4743",
    "rows": 12
   },
   "spain/2026/ce.json": {
-   "sha256": "1835820a9597ff71e285f9cb1ca437b4dafac347ffd23ee103840a2317b9ee62",
+   "sha256": "7fa82ea6506fc379a18707795cbd2036e067119d9e3071339ae18eb75ac686a4",
    "rows": 14
   },
   "spain/2026/ml.json": {
-   "sha256": "518a4b42f6486247f346994a4476d1f208d761bc6d7bcb91bb2ee68df6626d3d",
+   "sha256": "7affb7d33ef5ac5713ed1a1ca129b8bbbccde4cbb9425a095b6ec2e8d09527dd",
    "rows": 14
   },
   "spain/2026/bi.json": {
-   "sha256": "11fc00e63ebf8c1c95538bb093770175389e2d545dca53e15d02e79790a43ca7",
+   "sha256": "3a110b7300e755274be8f5c3d7965e309abe7490240b8d71614ac80ca25f8fb9",
    "rows": 65
   },
   "spain/2026/gi.json": {
-   "sha256": "c714f7d79c20bdde097a85fa24024cb81147c8ad7a4699bb88d262f20bcdebfc",
+   "sha256": "30be3e61d8335c704b31759d9d52b0b1164c3ee07e3e9e557dd5bc767a708c1c",
    "rows": 64
   },
   "spain/2026/al.json": {
-   "sha256": "fb8d46d0c116b63d4c7a7ae06bcef88bed0c0904337775cf7e537371b9921b8a",
+   "sha256": "f4fc0ad32a3a7853b58b5de8ba9efcd25bd713ce7ffce585d02caf3ca52f137c",
    "rows": 67
   },
   "spain/2026/nc.json": {
-   "sha256": "762e14fad5391f46aaaf75aa340550fdba37f235e6d39b784cfce4714d108f52",
+   "sha256": "2d6fb27585b8b677bdfc0a6049133d7d692cad85d78b97de5077ce87fa8d63eb",
    "rows": 42
   },
+  "spain/2027.json": {
+   "sha256": "c8398288e816ea1a7155c95728ec07391f569677344fa2522cb80c3d3122dbe2",
+   "rows": 207
+  },
   "netherlands/2026.json": {
-   "sha256": "2caaa8de32b969c79b804061bc5c6d639a9b0894220b28e9a8bda24fa20108b6",
+   "sha256": "3e332cb77aeb26c6aed2fe885792b4cd6511e871a80dc857f555b31d832af11f",
    "rows": 210
   },
+  "netherlands/2027.json": {
+   "sha256": "e356a95c581bb7e134390c25d87875d3d6af3ceb9f324f873b85770823eb4e0e",
+   "rows": 56
+  },
   "france/2026.json": {
-   "sha256": "68ea65295255adc2d7abd31867c72fe4b98b139b2382cf22feee93ff69adf6c2",
+   "sha256": "f147f5edcb6b71f7c7108c18368b58d2826133ff8dc31ea2260a410479682fdc",
    "rows": 511
   },
+  "france/2027.json": {
+   "sha256": "188fc02929a555d72704a187529fbec4d6cb5f96b86411e2fbcabaf211ba3994",
+   "rows": 11
+  },
   "singapore/2026.json": {
-   "sha256": "46ab85122bf0534074fa1461cb014fd680af3aadb117618e8bb67b6f49054183",
+   "sha256": "378cb592c3fbc3e063d0ef28817128b4cd9ad711c18848e232c6ce4b9296b7a3",
    "rows": 302
   },
+  "singapore/2027.json": {
+   "sha256": "3843541c6223858ebf3c0d6a31aef3ed78e3cc87f7f05e411b054f7c4f568e9a",
+   "rows": 104
+  },
   "uae/2026.json": {
-   "sha256": "932a18177a0c081bc736c1ba873319e6945a0c503cc49b3aec15e93f0c7d67f3",
+   "sha256": "2419a11b97ccad983a77449ca4f6d674652dbd4b94ed3374ba4a9cff2dfd7ed0",
    "rows": 166
   },
   "italy/2026.json": {
-   "sha256": "89380b978ba5b2dedf05390877e0bcdd6a935c702d117d94866e3b3168179efa",
+   "sha256": "5077621c8f659897bc5bd102c2ebef5b7e95ca05a825938dbbce2a51bccade36",
    "rows": 274
   },
   "italy/2026/abr.json": {
-   "sha256": "f6d5c6e8ecc980739b127186219153c6fdb6d36ec1de97bbd58dde382ff9eb53",
+   "sha256": "827841409251a790e24f16e8d0486d6f1ddec93402d4f95e7b4e7df2c4733ef2",
    "rows": 15
   },
   "italy/2026/bas.json": {
-   "sha256": "c5dab45043a2db47fafb3dc4c95dec25a437ae6c94d220d2a694267fc3f17b8e",
+   "sha256": "b1e9bc8d71a744c204695d544af05f5e37a9789231d412ecffa0a1e1f3493041",
    "rows": 14
   },
   "italy/2026/bz.json": {
-   "sha256": "9e14ef93876547b5242808dcd0a440e5809980c5b2d737655af1c30d8fd76338",
+   "sha256": "2fefd2175d814a995f50e9dcc5184642c35ff5637e4e943e7eebd8dbf20cee73",
    "rows": 17
   },
   "italy/2026/cal.json": {
-   "sha256": "8d20fc727c37c0ad1cf37785626e5f25379f9bd62b93e92458518cb78c17373a",
+   "sha256": "9ee9baf43578f4ce2fdac67cd0f243f39819acb8974396c0bd27cfafc181f691",
    "rows": 12
   },
   "italy/2026/cam.json": {
-   "sha256": "cc4c5e4638bb099072fd3870caa8da69dca90a1badcb902a72375af7cc5b76e7",
+   "sha256": "2dc6164bc9b2acfc72a16d29a2a0f3560d017ee51be164d8f76d6a0bf349858e",
    "rows": 16
   },
   "italy/2026/emr.json": {
-   "sha256": "06f1b5a86ecc54ab8f83cb91311a1b989b91d18cf0bf0449e5af87ee72699d93",
+   "sha256": "321baec880d9829240cc55754b29da61ee18a67f406b5b2641356f3d44211a3e",
    "rows": 16
   },
   "italy/2026/fvg.json": {
-   "sha256": "a8db812a37a114cfe252bbd2c42734a52f8f36527fee406eee880635d644e646",
+   "sha256": "bf0c950c4f34db2056d234514a4b7a49cb247f217e60b40306e61d4b1069749f",
    "rows": 19
   },
   "italy/2026/laz.json": {
-   "sha256": "8d72203a2483d823118da40ea58f4d03084857f2cba73b6afb8bfcf049ac86dd",
+   "sha256": "a70bcc491df1b393be0b688b7c106ed5f6276b86c32c27a0e916aad767fab369",
    "rows": 16
   },
   "italy/2026/lig.json": {
-   "sha256": "ac72535c67606c3fa3101458000f58719e87ce775f8758a8126a943d86c7dca1",
-   "rows": 17
+   "sha256": "af0e9d65c2ec8c90d13d58675a86d3d4d304e459c89dfa4ca63894274e73381d",
+   "rows": 15
   },
   "italy/2026/lom.json": {
-   "sha256": "6dcb2129233b6ab593775818e2ca1d5e2c2367e81c87a73df9f3f22c375401ac",
+   "sha256": "b1a3dccb82f6574e74c3771b38ee8963b5573d0df9272b8c0db44dd18caed388",
    "rows": 16
   },
   "italy/2026/mar.json": {
-   "sha256": "e7097e04258ab5134318511cd7810fa3a4b9266bd42d66d75503381de97c55e9",
+   "sha256": "aaa5ef31a3e5baa02cd1f17fbc983fed197cdf315b54f37e2831ea0b372d595b",
    "rows": 15
   },
   "italy/2026/mol.json": {
-   "sha256": "d87d55b3f552238368693c6737e9b26aee047631ba45a9567b9bf87e61618b88",
+   "sha256": "fcfe13e87f3b9c810cd30514c63ca86c09abaf36c2381a36a90d66032f6ad3d9",
    "rows": 15
   },
   "italy/2026/pie.json": {
-   "sha256": "a522b9de8291709905933ac9affbc7880c7d72e5203dfca5c4e1ae84f8b083dc",
+   "sha256": "674debb4e5af71a057a559727cb134c1db3f1df79416158e82029762b8ddf361",
    "rows": 19
   },
   "italy/2026/pug.json": {
-   "sha256": "089b1a2cc2cd596a3fa183b5ada4f5d8b06458294d9974cc21bb695920a3f2e0",
+   "sha256": "53ed0910ee7e211359ce9208375754fc2e4aebb8d5d7be8bd608412f23e543f5",
    "rows": 16
   },
   "italy/2026/sar.json": {
-   "sha256": "6fbe6782b03e2ed99c8c11f958c8adbd756f9a8418f8931782eba95001197584",
+   "sha256": "15ab3659d9627f3d3797bbc5c106310a7a48ac99537ab07a5435ecfbf0397634",
    "rows": 16
   },
   "italy/2026/sic.json": {
-   "sha256": "19663476f2e08e7f3f3d66b4adae33df652ae1028a6bb5c5c750d2d859fd2403",
+   "sha256": "f84598acd6916da29a3ad70e24c2b654ec9e93c2b52591f4c92ac2803dc1cef6",
    "rows": 12
   },
   "italy/2026/tos.json": {
-   "sha256": "0cb11054d849366b034d6efc632cd9fadedf9b29e9b3a925a52a60c0d1c16290",
+   "sha256": "f87f341b7e4fb7ec7efb161a068e808fbe3be031dfb8eb8a197ff8578df3458c",
    "rows": 16
   },
   "italy/2026/tn.json": {
-   "sha256": "a0c33d805eaeb5abf7d3b02b52b799acd066ad99e756b9641466da0a1cdbe9f1",
+   "sha256": "27ed78f11efb779d0acffa0d7a7e9133154abb7a3933951e948b1c0ef789c1c7",
    "rows": 16
   },
   "italy/2026/umb.json": {
-   "sha256": "c05d3d7b500f0d5af0cede5d803c0abb78c8bfb49dc8da3e38df34cccb2712ac",
+   "sha256": "dc6b3c2273a9350be9a4e40f272dcae2b11c67a6662c3e8cfad3b0dc7409f67f",
    "rows": 16
   },
   "italy/2026/vda.json": {
-   "sha256": "e7d8175b0af3a0f32bcd9cce823b740bea1a96e83c49b2f79e9555cb63e6b32e",
+   "sha256": "fe689adb44e15831dc1338d1335661b16dcbe0de5a22f654b20ceef6e03e661f",
    "rows": 13
   },
   "italy/2026/ven.json": {
-   "sha256": "d6e31c1cefa687af5ea853ffb67a76956d2af36069bd0de6145d563d143b88b9",
+   "sha256": "797e8fafb2075574775257d1e590fdfe27f88addf9394e9f1d0c4b4475b214f8",
    "rows": 13
   },
   "portugal/2026.json": {
-   "sha256": "bf1537e6f296b315ebd3ca5a9551b7f2c40ef4bcfaefb2d86f6b722e62e47c24",
+   "sha256": "84d2be0bdde42d936311ea5b35d6f244d9cf3b7a8532e332b0b3599e89272e1e",
    "rows": 350
   },
   "portugal/2026/ma.json": {
-   "sha256": "e506dc83554879fb8d1734c259125f8ec0339ed623aec9bf817df86d10be8605",
+   "sha256": "77025f5dc00a77ae0acf7b7744c29698ec053afce362691e6d635a2483979330",
    "rows": 41
   },
   "portugal/2026/ac.json": {
-   "sha256": "4114f208a2c300400decfa2411832cd29873a45de09fb757de2af9062936f4b8",
+   "sha256": "efd0810b2276c1ee3091c5cd15a748a66745cef21783d478620e488c7a564eab",
    "rows": 47
   },
   "switzerland/2026.json": {
-   "sha256": "34c1c62f32766c42f3147459a914c4acccb3284b663222b1c8a851eb18b3f0d2",
+   "sha256": "3bc1891ec704b2bff5f0d93e59e6c3d6753cb71a093bc1a42564ef03be8e7f51",
    "rows": 319
   },
   "switzerland/2026/zh.json": {
-   "sha256": "fc7753392b7f6f75cfe22ac40829db06614c2401ac407a4f997aa468447a346b",
+   "sha256": "7705db051d4eb2d63ea06a0a4693e7205000c21df9d87e7dc3c8ae94db7569cd",
    "rows": 45
   },
   "switzerland/2026/be.json": {
-   "sha256": "1f4fe85b8b306862be04f2c063b47f02e66255d0a413f1b3feccba5a7a6b4982",
+   "sha256": "236570bfa7fbc08d5610e4d19ae37fbd4eef82792fef0724b9054bee46a461e0",
    "rows": 53
   },
   "switzerland/2026/lu.json": {
-   "sha256": "410dd38a0b3018b885ad6205c681401e8c2f0b9a9fdcf42b6349df7bec4e3d21",
+   "sha256": "92c0a68ee21282b5c6c7ad92d4df32b5931723054261ce950bad1b48e0aa4103",
    "rows": 46
   },
   "switzerland/2026/ur.json": {
-   "sha256": "a3d78db8f3226ca5e97a089aca2c47e2bacc719b65a5575d82d02ea19eb780ad",
+   "sha256": "201f2b478051b6150a5d1908f0d8cd4aa99e4f74b905c6aa1aacd32d64ec4b4e",
    "rows": 24
   },
   "switzerland/2026/sz.json": {
-   "sha256": "712c03b62a13fd69cbc40f9c576d86d4b046da093d6faf3fee89b633d789d0b7",
+   "sha256": "1d664774a38c02f1aecfbfa3e42b2615b21f8f25349e0a4ab8ab7a54b555934e",
    "rows": 37
   },
   "switzerland/2026/ow.json": {
-   "sha256": "88c8256701ea55ba5b2b362fe023c67bdef2b356e9dce5fc2d7b56f846bf3487",
+   "sha256": "67043d04b8d983de103a846423cdf6038e3b7138f5b4be548793a2be63d6fc01",
    "rows": 21
   },
   "switzerland/2026/nw.json": {
-   "sha256": "47244bc0eccd5a9a07030a599fd5cb78c8facadd7203b1e3c255cbdfeb1a8636",
+   "sha256": "fd7a393f414bcf293bc5ebef81e13ed02dad3197c67e495f3ba5adbd1f961209",
    "rows": 40
   },
   "switzerland/2026/gl.json": {
-   "sha256": "a05463fdcf96db457c95041cd9973253aee1e155ad0b785700f698358a8f7ecb",
+   "sha256": "ab31b48ffb4fe16c90704f5f8cbad15b3bf63504b21d5cbcf0b4bb8ff3b7a13f",
    "rows": 31
   },
   "switzerland/2026/zg.json": {
-   "sha256": "596f6f733291ae47d4e5cc03f9c0f4884fe7d519913f31b5ccc05facc3afa980",
+   "sha256": "3b22698e501e65b3a4264d9ed194a21063af430f8a8948568ea47ac60198a28e",
    "rows": 49
   },
   "switzerland/2026/fr.json": {
-   "sha256": "2a2e31c16c71a704dbd3b0fa1d6ff7f14c8b3476bb09b0122b620e2cfdba0164",
+   "sha256": "ad5769bf2029fc5de37fb2f6eb5bfdd32a19ca6e7c346c7d14dddb8b06f1760a",
    "rows": 33
   },
   "switzerland/2026/so.json": {
-   "sha256": "fc699b3f6e3d5d00e87298270c2bfd54d94f836859d0861e098ea0f352ce6c03",
+   "sha256": "711f30757a80aa6fac2d95a162b0d9d4743ad06ea63f7ca0a3d24b84e956ae9b",
    "rows": 35
   },
   "switzerland/2026/bs.json": {
-   "sha256": "6946aa9a637e7cb379c3033f5dc41ce3f1fb6a466edaf1251e565e8230833fca",
+   "sha256": "0afc43f856fb443dd68cd3f60a5a1c26f3e9fda66c1cc4855f6ef78b754832c3",
    "rows": 34
   },
   "switzerland/2026/bl.json": {
-   "sha256": "27099e908f5a743d5a221e3a31807b5e6779731c2bde1fd92f7abd03be3eaa1a",
+   "sha256": "db3cb85a0a9beb1fa5642ca04e81c6bc2249e99299e5625d9f7f8bafc780935e",
    "rows": 28
   },
   "switzerland/2026/sh.json": {
-   "sha256": "8c0f7a49f2137a4e69e62dfbb06962cd9701f5b7f0bbeae7da88fe255acdf40c",
+   "sha256": "3e903f50f9f06d298b0b5053b10d07e5ca5c90bff3fcbefe1a646dfda0087fbd",
    "rows": 39
   },
   "switzerland/2026/ar.json": {
-   "sha256": "76624460ca52c9f8553f5de683113a1460c5c5e2cffd1ead814b1eb68cf0683b",
+   "sha256": "a40e83bad619258a2e6f56d5715b76a7c88e4cc78f9cbb52a412891d142e6e2d",
    "rows": 46
   },
   "switzerland/2026/ai.json": {
-   "sha256": "c01192737637a565dbd9dfbc81eda2edaad737ada9cc2e9b856b5ceeb96c271f",
+   "sha256": "7837a522f75e94ba9005ecc62b099903483e937cd20156f9151527eebaede77a",
    "rows": 39
   },
   "switzerland/2026/sg.json": {
-   "sha256": "8d68ff8c935a07787d8ed081187287945c1589ee6137bc32955990bbd01232b1",
+   "sha256": "ba6272525fec6a48a9cee3d29a99a5db597a2986b720e528549aa28fb3f20d7d",
    "rows": 31
   },
   "switzerland/2026/gr.json": {
-   "sha256": "5f1249367885c45c66046b1d8372eab09cd5323948dfee0cf0e9669191c5c736",
+   "sha256": "17fa8224efade1d511c89fedc39368dae15777568fbf2dc484c6b1fc7386e634",
    "rows": 42
   },
   "switzerland/2026/ag.json": {
-   "sha256": "d447fda31d488d10eb5f830c5112657dbf9be6eb5d51f303af69f804bea0141b",
+   "sha256": "956222af0a77bceb66cfbd59ee62eafa43489a0e3d3eb92e6893cbc398554e54",
    "rows": 35
   },
   "switzerland/2026/tg.json": {
-   "sha256": "58e629c641a7e74f58fe93fe085d1b50bcf6a9baf0a308a58c08032b1f152a24",
+   "sha256": "aedb9cc552f0eaac00222c9d09ad97a41f44a73ee76311b4b0e5e74d9ab92504",
    "rows": 32
   },
   "switzerland/2026/ti.json": {
-   "sha256": "f8a85c555e1fc3d9ab361502830987e6c0364b440f4bcf13c85b7097f1ac5aa8",
+   "sha256": "eea6ed58989a20eb9b1997d8f8e98a0c622022a1656b267975a64e318075ddf3",
    "rows": 55
   },
   "switzerland/2026/vd.json": {
-   "sha256": "2ac4aa51d424ebeef768ae8b95730e564550f75c162588138b8ab8b2e1a57cc0",
+   "sha256": "acb14f24b970e77ec2f8bb5985032f907bb408d41ae766eb021ccc1cd9f33127",
    "rows": 44
   },
   "switzerland/2026/vs.json": {
-   "sha256": "a4a609fe4a857cfa9e9abc45f1140b4dc2a2a4beeabb6c49fb748e714ff624e9",
+   "sha256": "af2274ca5861200ea84fd468987e04c05a07799f1cc6180c6dfb11b744c8bcb0",
    "rows": 55
   },
   "switzerland/2026/ne.json": {
-   "sha256": "f9937fbbf0d29281d869faed64426f04288ac75732e18e911647067678689a53",
+   "sha256": "293eec059c339723cd82742043304114f186f4541825569dcac4eb14e760dd06",
    "rows": 53
   },
   "switzerland/2026/ge.json": {
-   "sha256": "60423f452ae7ceeada8d7e32e0a42ffe3b71638118cfb116dd8b8d90ac49973f",
+   "sha256": "f4ede80207e0fb1bcb4fe3f57dc71e2da90deb9d48bb82fd0383e2965c7fb9dd",
    "rows": 47
   },
   "switzerland/2026/ju.json": {
-   "sha256": "fd018a9d8719b0070cc8e8832f6b27eeb1529f7a4cc207f0258a13c2428cca83",
+   "sha256": "19b512a2fe23fc140e4eaaa1f684aa541b9def8e2d9783ef80561107f6f91844",
    "rows": 39
   },
+  "switzerland/2027.json": {
+   "sha256": "43ff29339bde2fac0c0f5553fc8dc48a6d53951ab7e7ec42863d8feb7a730f89",
+   "rows": 195
+  },
   "denmark/2026.json": {
-   "sha256": "23daeb7730d6a8f33a9b36d6c33c99c7cfb93599628f571177a3e7cef6aef3c9",
+   "sha256": "8d8bacead0521d8f07906ca77e49f3cb805b8f7f985058bd0318238b7293761f",
    "rows": 236
   },
   "denmark/2026/hovedstaden.json": {
-   "sha256": "4a934cbcd335ec2c65f5d7d4dcc7e5858a2e406a2b6ab33f91ebfe41242e7c02",
+   "sha256": "63c7d63ef346d3c256ffaf041147b9bbb0bb74e77af8dfd9abcdbeb06d766ef7",
    "rows": 116
   },
   "denmark/2026/sjaelland.json": {
-   "sha256": "817321d464be60c75bf1b627a9ab55756b26611ef0bdf40e21a1b7b7d610db0b",
+   "sha256": "0c2df607d0724beb2ec116a1c966b77cb8281b5f357b6b7c807c5fa26007e7f8",
    "rows": 68
   },
   "denmark/2026/syddanmark.json": {
-   "sha256": "3182af58081160c06ae753eeba520aa25379ea3434b709e488206d0d416a80dc",
+   "sha256": "dc327ce0462ff329ee4584af038dabb360a0865d08f89776f807cc460afe8bbf",
    "rows": 88
   },
   "denmark/2026/midtjylland.json": {
-   "sha256": "ec4eaa400d55cf37ce534115a410ffb6b4b8327112e3d9dc18936cf25696ab3b",
+   "sha256": "ca0edea17b165b3e8eb0eedfe10d01b192b9550b1ab59a6d54f28fb08c6d3ab2",
    "rows": 76
   },
   "denmark/2026/nordjylland.json": {
-   "sha256": "f62fbf4c58306490e57247abf54a1b29b69ae5126efb49621e85f4379ebfaa45",
+   "sha256": "d815213cc1f16e0648da89f9083a74ec32d1e3daacfd7befa788e5b21f081c4f",
    "rows": 44
   },
+  "denmark/2027.json": {
+   "sha256": "caf80f525763bf181ff89bdf57a464a80f569cf86c464fb97e10fc0216256737",
+   "rows": 147
+  },
   "sweden/2026.json": {
-   "sha256": "57fcddf1856ecfd4da9fcf44b49df9dbffd0dbeacc271e7234ffceaf4a6b8315",
+   "sha256": "c1ed5d401e5d9d57cb556bfcf8917f429fd3195080235ec32aa99dcf0d3770be",
    "rows": 243
   },
   "sweden/2026/ab.json": {
-   "sha256": "2d72c41abc64bdd1c92f64e01e530703c82a10f5e92a1d4d989e859042e05d4f",
+   "sha256": "e37fe095062961a8a3b35cce4f1f801f2c8f00dd768b9bcbc4695d0433920d78",
    "rows": 32
   },
   "sweden/2026/c.json": {
-   "sha256": "312a565446cdc762c6cf76ba0b486cb323a0455c651cd3516801da956ca6f199",
+   "sha256": "fbd68bd6e2eab0d263983185f479d5f2b3dc82d5ce7d9918dc4e1e173b925c62",
    "rows": 14
   },
   "sweden/2026/d.json": {
-   "sha256": "4cdefb31590c1c7678b52c54ff476ff38eec56a4fb2b33accb279e63325852ab",
+   "sha256": "a8548ba4e3db8ce23c795d89fac2013c766200614ab8a0d2f79feccbaa6e0cbe",
    "rows": 15
   },
   "sweden/2026/e.json": {
-   "sha256": "1b5c1cd4acfbc583a7ce4524ff40230df3d2f8186785ad6932e7e81897b989c5",
+   "sha256": "74f04a0b40776291301a1b8f25ae57ea12f3d3dd433d1b9d179b202174ed8a93",
    "rows": 19
   },
   "sweden/2026/f.json": {
-   "sha256": "f5fc821fb8acc8b03e964afbc6d127566948d375a83ee3ae70c4cd8e04a7272f",
+   "sha256": "31e645ac71a3a92f5ce2bd3bfd3d4fa5472196bb8ac5be59810fd0e618fbc19a",
    "rows": 19
   },
   "sweden/2026/g.json": {
-   "sha256": "6f228586b153e43837ac55525c20a937b59851b7de503829b68bb88fbfc9dbf5",
+   "sha256": "5621df456374a63e17a2f7142e347e324512914733e7b0301f118b6c5befa701",
    "rows": 14
   },
   "sweden/2026/h.json": {
-   "sha256": "7dd3bd5deb6255e056a192a4013980858a39752e9e9b857fffe8dde5bf162efe",
+   "sha256": "7dd0c70fe1562921ac7fc36ceac61d227cc9529eba114072d721c0d7f197fc57",
    "rows": 18
   },
   "sweden/2026/i.json": {
-   "sha256": "59f37f95e2abe1908afda2b1780edb8eec27ae2f8cdd600daaffd95c78da379b",
+   "sha256": "3f256fca3bb4a893d9b2bb7fe93a7d8ba53533030e529df9cff110a5d84d192e",
    "rows": 7
   },
   "sweden/2026/k.json": {
-   "sha256": "0e8a1d707a0f851266df88ef318e49e8e82c718b754956e5b6433df594aac89e",
+   "sha256": "80728b122cd4de7d8df7008e197e564ebc65126f78f6b6fefdb67c1e3690f502",
    "rows": 11
   },
   "sweden/2026/m.json": {
-   "sha256": "6863b1c4ad1978bfa368733735f5a2929e12475ef226d3cf77112d990692dc7c",
+   "sha256": "e6bb3aaa1b250f732c2c7ca862269e98c99a077793f383eaee81783f19667e55",
    "rows": 39
   },
   "sweden/2026/n.json": {
-   "sha256": "a1f27cb673db8f6c15cadda839c326913f2f9619eba995ef9d43689df3916fef",
+   "sha256": "c4e9a2f3f27a12373224d4f70349bcb775c650cd3e5adbae3c8cfe860afd287b",
    "rows": 12
   },
   "sweden/2026/o.json": {
-   "sha256": "619e052aa4485fcf471d55ca5cbdbad7b5e2172feddd8c56bd8d3993ec0a22e4",
+   "sha256": "35dc19b46ade31f8600aa1a59e96ed43cf4ee7ab2690a4539b14ce9eaceeee74",
    "rows": 55
   },
   "sweden/2026/s.json": {
-   "sha256": "897ef1354e5fa0a7542cab3cd8d4a2bde0f92f31981004f24fec935670cf8cc7",
+   "sha256": "11edc980f4c59bad4d025d787202778c6565308bb77d7158cea04f8d6a3e8f7e",
    "rows": 22
   },
   "sweden/2026/t.json": {
-   "sha256": "b027368f7485a4470344f9c7dfcf7d54ca4c7ee564626f5dd55b396622bbd6a8",
+   "sha256": "b60bce75f4b09feedb926b472b8272244882430d9e59602535d10011962e1cf3",
    "rows": 18
   },
   "sweden/2026/u.json": {
-   "sha256": "132744fac109212cf1f6d5a02aab58cd49d5fe956a3a43a0da4965393e8d686c",
+   "sha256": "94a334e570a034c8437e07e392fabe78e92bf1536f64a28003878f7002e7f2e8",
    "rows": 16
   },
   "sweden/2026/w.json": {
-   "sha256": "6cbe4723b5e32f6bb5642d175a7c744b34c78db5f3e93be42a5d31f4f2bab5c3",
+   "sha256": "e1c935035b133ac097883e229bf19e148e3c502337462b0b5476bc7e12c0273c",
    "rows": 21
   },
   "sweden/2026/x.json": {
-   "sha256": "6e1fa44b8b940260f6d79be3ddc33fd7677df175ab85993ab3aace9aac2e952e",
+   "sha256": "6fe8c8f314d26bba2a98c23b3a92a7ce46f7a1a99add661196e545c2282de407",
    "rows": 16
   },
   "sweden/2026/y.json": {
-   "sha256": "e06534ccc166a30796d60f4e13a46f516e584a0a74f0b8fdb9f4cc841048225e",
+   "sha256": "52145554c0d55d0aecb76f58b76d5f6f2746bf34511afe1bede13e320a21fca2",
    "rows": 13
   },
   "sweden/2026/z.json": {
-   "sha256": "5da7d31253ef2745bed8d1d5c33eee783b3820f9d7827fcb6f1cbf22f0785978",
+   "sha256": "6425d291d3320327a99e2f7884fe395cb678fe5757b4cb62242d016b3f12c9ea",
    "rows": 14
   },
   "sweden/2026/ac.json": {
-   "sha256": "6cbc23dc274cbd1cd61dfd02ca7130b977b8fa0d3051da7584e288a0dcd83e8f",
+   "sha256": "b8fe98eaf02d2a1d584f3f49a7da53755777b0bec5657adb6f5179134e6a65e1",
    "rows": 21
   },
   "sweden/2026/bd.json": {
-   "sha256": "a0f0181176472c074e2521e3a5375eff008d15fd25b161dd893b39415e8639f1",
+   "sha256": "92246b6daa80be20c14293faf2be9a87e738f345c280a0f4e199af5e02016aca",
    "rows": 20
   },
+  "sweden/2027.json": {
+   "sha256": "e6fd1d044d7553bf10682f6f4c8c7411fe352614d818af340059d03f4b13cdc2",
+   "rows": 149
+  },
   "austria/2026.json": {
-   "sha256": "871f2dcceeb86adcb8420b68d5c140d20d8125103a1be15a42e12aebca5c56bb",
+   "sha256": "e8484fcb16b3af66bb931182845653ab56b032078ac64e5682da4b5995de51d9",
    "rows": 290
   },
+  "austria/2027.json": {
+   "sha256": "24522b88a54c4e63498349bcbaa2739bc87704d9f81316098a4a094893308461",
+   "rows": 134
+  },
   "poland/2026.json": {
-   "sha256": "bbe862dd80bf2601e7dc08fa134d72f0c56c7ba5a7f1a09300b507d8efc79713",
+   "sha256": "9a5034d715bac1551b44799f1512e2ffc22804784f72aab91dd3f1e933dbe178",
    "rows": 263
   },
+  "poland/2027.json": {
+   "sha256": "508c418787a3138d2338eac3aae8ec5c18cec34d041db58c988dd08f635a1dd3",
+   "rows": 66
+  },
   "luxembourg/2026.json": {
-   "sha256": "5457f0ae165fe7c4318efe36370a89505f29c34c4ef2a4876be801fcc050e683",
+   "sha256": "804f44d2779fd986a1c2e39a5aca54224657bb553d09ab6fdfae31029fddeff9",
    "rows": 297
   },
   "czechia/2026.json": {
-   "sha256": "4a994adecad013f679912c58e0c0841a04c64878c15008c77f771287665df7df",
+   "sha256": "1862c0543077b63a101839508135e67596ea7fe1bd9b7adac6841bc1704c100d",
    "rows": 236
   },
   "norway/2026.json": {
-   "sha256": "becfc8e00e289ec409763cd9176383070f68aa3d02357d6c7eba5694668efc67",
+   "sha256": "41c115f56c1849aa0719943c46cb98354b19cc4745d35aefb848e5c5b4e9c3b5",
    "rows": 197
   },
+  "norway/2027.json": {
+   "sha256": "e48d8dc52f6c85feeebb90ba7aaf20aac79c51bf11d767abce4c8b47fc0a87d7",
+   "rows": 128
+  },
   "finland/2026.json": {
-   "sha256": "a89d38b6fbdf9287b1611d03a331820798dc0138cc7c9f77eb34925144b90934",
+   "sha256": "7f4006b9d8f41374eb7b39fc97005196269c00d6da3825c1620c27c41c16dbbf",
    "rows": 251
   },
   "finland/2026/uusimaa.json": {
-   "sha256": "a8992b80185c1c05e75db2b66bfdbdcf70664e66219acabf6d95041fb0cc5cbb",
+   "sha256": "732146fd118a5c44618698ab1a5fee5e5a9fa78a03c3cbd532ceb196fe259d42",
    "rows": 110
   },
   "finland/2026/southwest-finland.json": {
-   "sha256": "471725941221e9e24cf1e5c47d7e97cfe97c556c4ba5417ea9920684e76a92da",
+   "sha256": "889981410082c0860533916f428bb95bd7d18cbdd122d75c83824bf5685904b8",
    "rows": 114
   },
   "finland/2026/satakunta.json": {
-   "sha256": "59fbf5dd8af1f70831a1801ff7a13d72c87d5c5ecbf837b711a0b1d8219f7ba5",
+   "sha256": "ee8b08110b9ea0401917d7dc794fd92e40a27a583e771e17de244bda50a37bbd",
    "rows": 70
   },
   "finland/2026/kanta-hame.json": {
-   "sha256": "414767d8be71112116e67b9601c148e208441bedcc587273e867bbb1b2311dcb",
+   "sha256": "b5f367ab0048a488223177aa7ce120e8667cee2c9bef68d88287b57ac9d73bba",
    "rows": 50
   },
   "finland/2026/pirkanmaa.json": {
-   "sha256": "0699beb40e3a6b53b3c5ee48990b8247a0455f211aac168d9bb7ed31940192cf",
+   "sha256": "809e66277e0e0647e2ce81eeeb79c8c4275001556bb83a67394a6b4eff564327",
    "rows": 98
   },
   "finland/2026/paijat-hame.json": {
-   "sha256": "89085bbc35eb0db9f0fae736a995828570e4190c99fd821c36406df784113505",
+   "sha256": "d666c4e6db7b72f10bd2a8c73531bdb26d5b2945656648949ce35086055fd266",
    "rows": 46
   },
   "finland/2026/kymenlaakso.json": {
-   "sha256": "00fd555356b19614a38b764cf0f4a0218a397aec344cab14ed0bdf055dfbf3f4",
+   "sha256": "350267cda9a685e253eedb1d267993cc7ae9df7f167d1a5fb2cf37f7b9ecdd84",
    "rows": 30
   },
   "finland/2026/south-karelia.json": {
-   "sha256": "41396fa753e671787e12099be0e3e019a2b77d9c9c808150f76801a174ebf1b1",
+   "sha256": "3870d76747e8a14c38a1b1320b72b76adc71ba6c041a5fcc63999d15c5d686ad",
    "rows": 42
   },
   "finland/2026/south-savo.json": {
-   "sha256": "4bf56441691a5edf810cf2d21ee00562c740115dfec6afa8124bdfdea6a8a023",
+   "sha256": "aa6eb87c95c709db11272bf25659b14d6e1124f80c35a260048fdc6940524908",
    "rows": 50
   },
   "finland/2026/north-savo.json": {
-   "sha256": "8225bccc8e83df3e752e72ad391550bd1eb90b29997965105ec1cad3066a0965",
+   "sha256": "049f4aab4ec8aa939c2f2479277b4148a613990cf342bc555d370bac38055a66",
    "rows": 82
   },
   "finland/2026/north-karelia.json": {
-   "sha256": "efc08fd009c70207e381a5aa82c88a2fcde61a645462477fe1ef472cb1cf281c",
+   "sha256": "97b39e079cd61247644b711ca8aa69a43b44ce27221a02a170ba37c7cd397871",
    "rows": 58
   },
   "finland/2026/central-finland.json": {
-   "sha256": "577f407cdf70e72f73cc48dba0850004d637efc5a8dab6eb3617cbfd210598ff",
+   "sha256": "c51f970fede36062d89a9a607a4a0f280c9cbb6fcf2296043e816b6aa46d5e9f",
    "rows": 94
   },
   "finland/2026/south-ostrobothnia.json": {
-   "sha256": "02a06449800fe17dc32558eb957ecd0b6968d9dc8932973e099184b56ed7cb1b",
+   "sha256": "bd8979adf39db0d3234c8c5d170584b8373fb2e6dfa9ec3fa8fd34bc1515b02b",
    "rows": 78
   },
   "finland/2026/ostrobothnia.json": {
-   "sha256": "f6caa95c22d4bef1056f6c4d3f8b6f6276a56d9986a3a1c175709a4ec9adda32",
+   "sha256": "2f05088a415112b32c28acb2c5bbb9956505613f424a1bf0e86752aa349b7714",
    "rows": 62
   },
   "finland/2026/central-ostrobothnia.json": {
-   "sha256": "ff31fc8152747e47db7e6cdc4633db888946a8b57cb268c1de3ccf64c672a705",
+   "sha256": "c492d69a0cd065728e1862cc07bc93fdea4291a49ed1bf1eacfbfc7e83ea52f1",
    "rows": 38
   },
   "finland/2026/north-ostrobothnia.json": {
-   "sha256": "507df23a064c97ff4e1efe12666b0b28860af61c0ecd7a568964bdff380cdbbf",
+   "sha256": "a73ab9968d7ae54be7aa884b8099edd3f305a2e73e1630b3790bc9037930cd21",
    "rows": 126
   },
   "finland/2026/kainuu.json": {
-   "sha256": "2b53f5d9cfbdc99c2b12218726d358fc1aaa1e7cb362efc87fb670c36fd5e33c",
+   "sha256": "1b1ab76761b018a78dbca32b8bf1b386ba80b583dd4f6858a58282b19da327fe",
    "rows": 38
   },
   "finland/2026/lapland.json": {
-   "sha256": "be81a6f81118e2047a53cd728eb48d1af87db0b326de84a3158b466aa363fe94",
+   "sha256": "43028b483789183cb224383bf4fbde79d0a7d285591a159d949292961b158394",
    "rows": 90
   },
   "finland/2026/aland.json": {
-   "sha256": "18951a69674972b5b4913f2db5253ad4735afd48639cfbd52371e892c3da1246",
+   "sha256": "214c11a9a79f3ef30c01772c5b6688460edd41dc0c27c58036a22b84e21f7ce1",
    "rows": 70
   },
+  "finland/2027.json": {
+   "sha256": "f47dc7588a8013e82a55746e5f2e7da0bc82dbe57d1985a7e93c4ffffd004b0f",
+   "rows": 154
+  },
   "slovenia/2026.json": {
-   "sha256": "98144bde026a8f773446787b9ac516825f40bb2a4360cef0f3b7128ff6e6826b",
+   "sha256": "f984379aac48c429509db39c046380232a43aecc162ec46ffdb651c8be610dc1",
    "rows": 232
   },
+  "slovenia/2027.json": {
+   "sha256": "23f9f4b32795b043bee307a46ae72f72abe2a656316253876476bf412a42937f",
+   "rows": 52
+  },
   "romania/2026.json": {
-   "sha256": "79224baff30b3a27364684c667d334c046e95e2c63aa589d3cebd7d12a57a009",
+   "sha256": "3afd36c8ba3f031b3fb1bf94b8853fbf13e3803893f243cd88b916f636e26a5e",
    "rows": 259
   },
+  "romania/2027.json": {
+   "sha256": "98f7795a8e1363791658927125120e862ece3cd63e079bc95282fe5b50a33ae9",
+   "rows": 21
+  },
   "hungary/2026.json": {
-   "sha256": "2bf365ead6bf4cd4c502e07b2329a1509a2dac6ddd5a4327e203bdf70060e6de",
+   "sha256": "1b99502dd5db47d1401af2f6d5d5664ddcad404d925997722495171c4074d74f",
    "rows": 158
   },
+  "hungary/2027.json": {
+   "sha256": "9186e26637496eabd6dae4e0947fb6e5572bc953da10f77efd80b57e373ce569",
+   "rows": 67
+  },
   "slovakia/2026.json": {
-   "sha256": "c136ebc9fdca112608e8b0f333369e18796e812621b41c1127cafd70b95f981d",
+   "sha256": "4e9d0071a7caba990e8797b34a6368ddfa723babfe0d110f83f660c4bc9e5186",
    "rows": 198
   },
+  "slovakia/2027.json": {
+   "sha256": "f495f0cb0e216439173409ab0b0d528697dec855709ca4d2f66ff557c0b7b11f",
+   "rows": 67
+  },
   "greece/2026.json": {
-   "sha256": "745a9554befb3e754783009f64f69560d285378c9fbdb0b5cec80e9e8234f96f",
+   "sha256": "4d17b60cdeeea1b9ab9f36faee3cefb3fd43fc43dab2cc8ed90ccbd2fa030454",
    "rows": 234
   },
+  "greece/2027.json": {
+   "sha256": "5f8fff5d9fe52486a87190032ccf87967d01fdc5125f87993e277133fe82bf6c",
+   "rows": 34
+  },
   "latvia/2026.json": {
-   "sha256": "5e0960c2759f83fb5ef843982cb9a781f1b8f1e2da91d0b215148f38497731d4",
+   "sha256": "0a7840dc536ea43f6d1a73d6e09d503074df6f3f1c1fc56aed23b0e39ad40ff7",
    "rows": 196
   },
   "croatia/2026.json": {
-   "sha256": "0329d05354dac057776e6b74c0b18db51b4e793a1f382edc769f2147ee609457",
+   "sha256": "d34075c8d23c60700e8e0d58b91106301195412a3c6ea6eb79231c23ab5bd2c4",
    "rows": 268
   },
   "croatia/2026/zagreb-county.json": {
-   "sha256": "ffb88445c03792c29ff66afe0f96e71c9f9f35eea25392b52406db8a1ec66bd4",
+   "sha256": "367a66c7575ef8c838c94c3df261aaf401873bdb7866eaa5e9423ced81328e58",
    "rows": 74
   },
   "croatia/2026/krapina-zagorje.json": {
-   "sha256": "40cf5cbca774867b33cd932a8c02e9d44ed0c31232559b3691cf5d637d8fe718",
+   "sha256": "85a27307b69a0869063981b82ad977674f80b0c836faf6b235a77a43ba4edd19",
    "rows": 72
   },
   "croatia/2026/sisak-moslavina.json": {
-   "sha256": "522054a82e36c2fd28ae7a55145012af53d900f0f1831897cd799e8c9af47d44",
+   "sha256": "02cfee994b94c634da0af0b5350b59ca0f6aaa30e1cc5c546ae7b5612465278d",
    "rows": 46
   },
   "croatia/2026/karlovac.json": {
-   "sha256": "cb3ffb477b565e28d3c08fc7e4649642aa66bb8a9e662a60bdf31060bdcb581f",
+   "sha256": "8ccdb33d6616092a585e9d1996bbc1ec17bd294a92c341761a2cd9140d3c9f51",
    "rows": 52
   },
   "croatia/2026/varazdin.json": {
-   "sha256": "ed84467531a85ed1dcbded1d2981f0a882ddaa103701a7d2a2a6ed561c3c4379",
+   "sha256": "029ccf6379835c412212db9de2a45836d92c62b5c5bab882abfa06f50624e685",
    "rows": 64
   },
   "croatia/2026/koprivnica-krizevci.json": {
-   "sha256": "0563992ee6f98a7e6533af9687c6d1256414b486652c744401c60b2f8c4ce6a0",
+   "sha256": "f14d21ba22d456c1ef377501af394ebe6c72628f08a55d3d2c91f193f4d5ba67",
    "rows": 58
   },
   "croatia/2026/bjelovar-bilogora.json": {
-   "sha256": "d25a1e60183f42385fe115102892d661b900b58b8e6ad3834d110680a5c5e1fe",
+   "sha256": "d41a067ba1e742db49ebfbaa274a62a6a8598653a0d1fe7b0b4ca02dce887363",
    "rows": 54
   },
   "croatia/2026/primorje-gorski-kotar.json": {
-   "sha256": "32e043d2c80611c3a78f794a8ec368fcbf03ecd68d65d008d8f2b126db5d6626",
+   "sha256": "1b928d59d91d26e4b62d48209fc747febd2e1cf5fb9cdf8f2548bf1e00510b6f",
    "rows": 80
   },
   "croatia/2026/lika-senj.json": {
-   "sha256": "ab287940254e20f73edb3fce9c935b3abb6965f8a8a4e562709f7223881504ba",
+   "sha256": "db58d35a8c43f34c37f08e4ac37f349d4def3e6115ff69394dc21b3eab9dc2f6",
    "rows": 32
   },
   "croatia/2026/virovitica-podravina.json": {
-   "sha256": "150e5a0cbc86744cf47a8b2135214c2a3f01fb8bebf3d928b2a551d29f437af5",
+   "sha256": "3540f60f6b0a0775ddd72c05b2f00fbdf8f8255b09218c103a32fa6a11cfde22",
    "rows": 40
   },
   "croatia/2026/pozega-slavonia.json": {
-   "sha256": "90a12bb9a7e7915fea4fe1617497a8f0b36a2a425aea5adeb8318e888614bbf7",
+   "sha256": "f1c6ee9757426214c89e1c694e7d9d6cbe61d30d45730d66ac96d19d399c670a",
    "rows": 28
   },
   "croatia/2026/brod-posavina.json": {
-   "sha256": "170bc408ab195febdc23e67ef75800d27b7cc02a16ba00a2382069bce19cfaf8",
+   "sha256": "2b44cafd10490d315b2a03f1fd97ba98c382f20562dece87a4920c857b4e8626",
    "rows": 64
   },
   "croatia/2026/zadar.json": {
-   "sha256": "170d197a065a9e307f82774b0172915ae15807e82331ae52a1406ca7e140eee4",
+   "sha256": "2040e5bf1256ba5fcbb6818ba0c634374e701fd2482dbcb0e76cde2bc585d741",
    "rows": 76
   },
   "croatia/2026/osijek-baranja.json": {
-   "sha256": "4ffc507aac360cd9455caef0ab9e0f919950fe9e7566449e554ccf03d8baeae9",
+   "sha256": "41c8ccca8594896b337fe7b47fdd4667ff7304d8c7b9127cb7a8465bdf239229",
    "rows": 92
   },
   "croatia/2026/sibenik-knin.json": {
-   "sha256": "8c2c31b28b88e58e388767c01a8c8d2a3f45939aa1e030ab4d1c95cc66b96a3d",
+   "sha256": "5232e14a4f4ac13eb84d4f7becc7766ea4d46b7c6aef59e6faacf4f5a60f6a1c",
    "rows": 48
   },
   "croatia/2026/vukovar-srijem.json": {
-   "sha256": "443aaac485ba5e57e67813a560f9b818d45b1cebd870913e2d00941e7765457a",
+   "sha256": "32c61474992b46de47fc9ec926c39e6100e85cd839c48ba58dd5e9d0411b065d",
    "rows": 70
   },
   "croatia/2026/split-dalmatia.json": {
-   "sha256": "6108c218a2123a6c3dd2dfdc9b97b44763efec5e02ba0b35a2e8596239c4068c",
+   "sha256": "f2273894454749b206949c385238c94b73d8993ea231ea67be05d2aa190c54f1",
    "rows": 118
   },
   "croatia/2026/istria.json": {
-   "sha256": "dd494c9b63bc5c0ce7e7b0f6632bcc9bb01c1b079bb3ef34ad79e2232ca2c13d",
+   "sha256": "d0663dd8b5cb7f932c7fe38824c5036d71d3a2cda2f7a5dfde42e5fc861703ac",
    "rows": 90
   },
   "croatia/2026/dubrovnik-neretva.json": {
-   "sha256": "58110f2c8bd9ee07e296ff4103b1d2e68c3d745b5879a23b51a0dcc25ce9b00a",
+   "sha256": "cc169decfd77f3bb3cf68db9de0cbc1f4091c131e9f971725ff5116cfe4d3547",
    "rows": 52
   },
   "croatia/2026/medimurje.json": {
-   "sha256": "9045f1a76f014a2bea065255ed93a64dbacf03ddc6aa0367208402c9a3808d93",
+   "sha256": "6cf59b97380f4cadc6867bee8570663fb4ae63f3050713425e358187c82726e3",
    "rows": 58
   },
   "croatia/2026/city-of-zagreb.json": {
-   "sha256": "6fa876dba10d71c9165b444734dfa5c95a6edb12c3c0898f7578dbd26ec34364",
+   "sha256": "b586ea70fc8f57632ca7d375146a1eb5ee445f5cbc028bdfceef4e44b0e98df8",
    "rows": 10
   },
+  "croatia/2027.json": {
+   "sha256": "da5e105ed988efc4aa951ee4908dc37231c931bed374b3fee10c4b6db10c2ff5",
+   "rows": 25
+  },
   "estonia/2026.json": {
-   "sha256": "ea6b8399e14f96c891317557590012e8477ea9c1aa55d9411ad6ac925fbf526c",
+   "sha256": "7bf24dff50afcf40daa75776dcaf999a1d3427089603474b028bf773100afd82",
    "rows": 194
   },
+  "estonia/2027.json": {
+   "sha256": "44495a23aa17fb240ea6e113e7e96cae5603d97156b56a54b1f45399daf0a7a1",
+   "rows": 51
+  },
   "bulgaria/2026.json": {
-   "sha256": "18daf5dc059ff0e5bf7ac39278a0cb051261fb0f8df812add627aeafc83c073e",
+   "sha256": "14d3b5b1f4c142cf500be073137faecc1b34ada8cabacae1e8965f1cc34340d4",
    "rows": 172
   },
+  "bulgaria/2027.json": {
+   "sha256": "3d50e565f5c551ef54367a41dba594846abd261537b68e28dcecbbd75da9a28b",
+   "rows": 51
+  },
   "lithuania/2026.json": {
-   "sha256": "dd807cff436f7f5fa109807b45dabdd6e13295fb2ace94ab286933fc0f6210c2",
+   "sha256": "03da24bda89641de3f4ef4bdffb2c984cdb85a157ea649eac3faceffb0abcb37",
    "rows": 126
   },
+  "lithuania/2027.json": {
+   "sha256": "df2d4f4446b09c3315a48e004e00173a5bb4773d1a11391828888635772df142",
+   "rows": 26
+  },
   "malta/2026.json": {
-   "sha256": "a2077aac634b67a513fab6d49d933a55b38c63ef83642706c1767c13eb904a4f",
+   "sha256": "1757e2968fe7af7d41c081932a5cbbebbdb00caa92ce9fc423e5f3dd94729326",
    "rows": 190
   },
   "cyprus/2026.json": {
-   "sha256": "a89e6b91cc273850f2771dbe079c36f9193dd29d66f49386a17e8adc43a106ea",
+   "sha256": "3b09381c0b50c61723160522288a066fb247a85cd29107e3ba24937ae281e273",
    "rows": 174
   },
   "iceland/2026.json": {
-   "sha256": "9cccdc96f1a3fb208ef98ed56a4023566df76d2e529a9b794ec5202827e0ca35",
+   "sha256": "3e94bb8885923617ba80a8a69d099a97ad1b47979583c3e7a4df9eabf2a5348c",
    "rows": 243
   },
   "ukraine/2026.json": {
-   "sha256": "d676f801e5dce1b608c4a3d882141aafe495f0543efd04c2b01373b67bc4c1c8",
+   "sha256": "afedf50e420ecb7d6dc191d518bf6254e362afa893d367fabf19fbb89906afc8",
    "rows": 164
   },
   "liechtenstein/2026.json": {
-   "sha256": "70d89a18e624990efc389895103777dc274a9443eca47a1f4dc16c27533b8c1d",
+   "sha256": "39afdfa0292ddf4fc413c7c29e39e9d40b84a5a71b97006ceca1d1ec9315b639",
    "rows": 254
   },
   "serbia/2026.json": {
-   "sha256": "421308573641174bfa48edc7adbbbf6e6b326b8a8b65f320225283b416ac29e3",
+   "sha256": "28ff00a047b74845eb10db38441394505b6ab07d1e5772caa9864c1d675b6e04",
    "rows": 193
   },
   "turkey/2026.json": {
-   "sha256": "b0c77308e23577d964ca367c858b27987b406add0fa793a244a3d30d6f3637ff",
+   "sha256": "cb33015e6cc79908e6082006dcf8e455d7d4f72ccaf9f11b89465fe47d50f006",
    "rows": 224
   },
   "japan/2026.json": {
-   "sha256": "2d2d7d6461693011c2c11c392d95c790af6108c387f509a0c52f93e80fa0fc7a",
-   "rows": 371
+   "sha256": "5013b375f780231cf39e84c3724cd4d82ecce0a7a5a6a1bd62d20e82bea8bdd9",
+   "rows": 486
+  },
+  "japan/2027.json": {
+   "sha256": "2644e41271c20e29d5cd9253512aabd871dda61d9dbe6e9fab2bd3ce5db4bb93",
+   "rows": 311
   },
   "south-korea/2026.json": {
-   "sha256": "1ab34163622e376a07e52543f8deed68804fbc0ecde543f2ca03f5f565f8040d",
-   "rows": 234
+   "sha256": "47a96fc77cde7d73e3801129b6461503fa69593a6e55ce9320824a3e2a4a78c0",
+   "rows": 279
+  },
+  "south-korea/2027.json": {
+   "sha256": "c5d1c9bd0a119dd19217622a2ea337e8cbce3099c94e139e411247f3c275b1d2",
+   "rows": 220
   },
   "mexico/2026.json": {
-   "sha256": "4362da43b707ca229c7cfed1b6427de47946a5c4f6f9c357cc723602af82303b",
+   "sha256": "9076fcc0c97104a7961b864d69a345052ce79ff8e82d9c994ff2ead7ad0be8f1",
    "rows": 255
   },
+  "mexico/2027.json": {
+   "sha256": "1747b41184f94b4a21de8310a479768b3f7de492cb7f30f214e50dd0ff4d2249",
+   "rows": 19
+  },
   "brazil/2026.json": {
-   "sha256": "4e63e5e96a8e3f385e70c6151f3bb187bddd2fd70b35e5c29c190e77e26d1948",
-   "rows": 223
+   "sha256": "192b706d96c79d702657bdb55f0f982a0c68f8501b2a81c9571c409b2aa02154",
+   "rows": 228
+  },
+  "brazil/2027.json": {
+   "sha256": "1592a3dd2e21c6162729cb945050319b0ef3074b5e2d350cea2f0b2f09e226a6",
+   "rows": 170
   },
   "chile/2026.json": {
-   "sha256": "d33c9a26ce4b8cbd27d80383048d50d10aa2a3f84eadcbf16f3379a2364be5f3",
+   "sha256": "b376e8bc66e67c6f599e88dbe2256d68be6c2ed9744505572e3f80985dca76c5",
    "rows": 91
   },
+  "chile/2027.json": {
+   "sha256": "416f946900f1b1e8978e9fd89c74626d31a508f8131a247d82f67a34e32090e9",
+   "rows": 67
+  },
   "colombia/2026.json": {
-   "sha256": "6a4673daa83d8b48a8267e2e945507e301f896499a8636981acec97402c68c25",
-   "rows": 72
+   "sha256": "a7c548e20d783370e38c99a3c3b7a42c38d4a8ae5ca3d9d5109ffee1c50b639f",
+   "rows": 85
+  },
+  "colombia/2027.json": {
+   "sha256": "b7de2c46a8e0651a39f7ecb62e9283d899cbda1ec4878b408d5ff24da002974c",
+   "rows": 16
   },
   "argentina/2026.json": {
-   "sha256": "849f0490ef459e5d1ca3da7ba66ca95dd5a358fbcb5a2a318bfcfee1c8ec224c",
+   "sha256": "04e94a37d4b79cbd0bd0b65a4ebe316ac45302be3b3e6ff7b5171e7eea7c9892",
    "rows": 88
   },
-  "costa-rica/2026.json": {
-   "sha256": "b74d555b292fc28a290545aa972c78de35a3f479682f4e7d30974394bd1f2c6d",
-   "rows": 62
-  },
-  "saudi-arabia/2026.json": {
-   "sha256": "ffbc82bfbbc762a54f76293d2b101194905f283e1f5fc2451f66d6ab4f5487d9",
-   "rows": 48
-  },
-  "qatar/2026.json": {
-   "sha256": "2169094856e61e9f4db0ac8e19c615feaf73cbe4068103e5cb136bda21d218e4",
-   "rows": 18
-  },
-  "kuwait/2026.json": {
-   "sha256": "85466bac584cd9a1cb704e028bd380c0aa57342cfb8ebaecb26884148df2d232",
-   "rows": 24
-  },
-  "bahrain/2026.json": {
-   "sha256": "fca53257d10b038593abc82f621463d1a097cecc66632fd7b2d3b761b8d8a07b",
-   "rows": 20
-  },
-  "oman/2026.json": {
-   "sha256": "7bdcf8ba9b59bf36db6277760c3f1db963530f6d00bf34722f2765d8b455a792",
+  "argentina/2027.json": {
+   "sha256": "8f13d9667b67127d0d5aca9caefcd48812053c47ad121cf3a62e741af6461ed0",
    "rows": 26
   },
+  "costa-rica/2026.json": {
+   "sha256": "b7cecb0a012574b184057a0c3d856f9d552192b29fa14703242bcb87bc0da472",
+   "rows": 62
+  },
+  "costa-rica/2027.json": {
+   "sha256": "318c65f53c49d178b0376510d4693a4c19674e2e3b7624edb780d3bef98b966d",
+   "rows": 33
+  },
+  "saudi-arabia/2026.json": {
+   "sha256": "482e63171c0c8f8a93a03045cb8ba047930e876835423d0550dadd9c6da584c5",
+   "rows": 48
+  },
+  "saudi-arabia/2027.json": {
+   "sha256": "5340d4f6a2107eb43dd03e4f041c451845562e0df5ffe8586447229fd98e9a7f",
+   "rows": 33
+  },
+  "qatar/2026.json": {
+   "sha256": "72fd2254894b557cbdd79e68f3b921f4967de9aacbe1370faf742463115cd2a2",
+   "rows": 21
+  },
+  "qatar/2027.json": {
+   "sha256": "baf305a06b9fa7add89c0cfce8fe2deb9985e336ca1dd3d061ac53a6fd78094d",
+   "rows": 19
+  },
+  "kuwait/2026.json": {
+   "sha256": "3eb1733270fd597fce2e4f4b2048d588caa9e3dee1adf9c47d38fd8f4c6a67d6",
+   "rows": 24
+  },
+  "kuwait/2027.json": {
+   "sha256": "04779841ef8994410fd067d5732c9e47b1053f125586687650a7e22ecff0bf40",
+   "rows": 22
+  },
+  "bahrain/2026.json": {
+   "sha256": "2c60cbae6cd8b476f5cf8a35935a260d0008ae16bebb024939cb1e3d2a7ab128",
+   "rows": 19
+  },
+  "bahrain/2027.json": {
+   "sha256": "fae11ae8d0a80d0446b9b365acd240137cd98d0064cfe3f2e9d4a40ad42f98a0",
+   "rows": 3
+  },
+  "oman/2026.json": {
+   "sha256": "954432c09901d3e0bdf61638778d7462349f64ce02622239a2f0c0a00f472aa9",
+   "rows": 26
+  },
+  "oman/2027.json": {
+   "sha256": "5621386f30f999f720bcca0a321f15ffdc72a136d121b5d29bdcd8e7ccec34b8",
+   "rows": 7
+  },
   "israel/2026.json": {
-   "sha256": "61b4c6be8b516ce828cd141243838a8ce62db411399d51cdab277d56c68da059",
-   "rows": 34
+   "sha256": "0cc3d21afeeb379da3c6de462cdd7704fd9fe1975859568644a5c2005b8dae94",
+   "rows": 43
+  },
+  "israel/2027.json": {
+   "sha256": "70ad339942682a04ccdc6adb1e2b4daa9fe899f35bf324bd3d149e23a62e013e",
+   "rows": 1
   },
   "south-africa/2026-27.json": {
-   "sha256": "4a068b5359ee0dced72130b0bceb554e7dbad3d714fb88a506de5a57061fff37",
+   "sha256": "c074874e3ba266f7c3977429b119628c7ea19dba64914b673fa7eea599fa23ff",
    "rows": 132
   },
   "indonesia/2026.json": {
-   "sha256": "fc4e9449a46609014b8291215d6c04fa3c494cf1468d8e1d2fcccd4347717599",
+   "sha256": "35acde6ae7f728878e2a1e4835f4087ab7df4cb3e214bf2c38e327863c8dce8d",
    "rows": 216
   },
+  "indonesia/2027.json": {
+   "sha256": "463bd5d702e2a569cab9987afbc750028d16b41399ccd4af38877a3b4078315d",
+   "rows": 204
+  },
   "china/2026.json": {
-   "sha256": "38b1d64e187a9a165d8be058dbd69729c45edaa78c38773bbb273e854a117f98",
-   "rows": 114
+   "sha256": "c7d8f9a0c22759b64c2b2130fc060c7d31995dc669b6493caec2eeb29c25b513",
+   "rows": 131
+  },
+  "china/2027.json": {
+   "sha256": "f6acb7f1ef408353fcd9a6d1341c525016dbcc2aaabddd2e2fa6b501f60e26b1",
+   "rows": 116
   },
   "malaysia/2026.json": {
-   "sha256": "ebc64fb5e19b975054ff3413c567934d42d3632e2183e05c0f68204169474449",
+   "sha256": "be3e20ee06220790497230eb041e457855a4a1b7aef2bad5fc3090b0f4f89538",
    "rows": 91
   },
+  "malaysia/2027.json": {
+   "sha256": "225fc3d2ff42d923e555cc134f3fff555d3898f40a02e6594c8271e8294d5190",
+   "rows": 3
+  },
   "thailand/2026.json": {
-   "sha256": "1948f0cd6d8d828433dd417b93aa567d8dd264b99b395c1d8e397c468f2093de",
+   "sha256": "4893e19c0041c3bacdec2e09e1dec2116e03651d1ecc7450fe554bccabd3bae1",
    "rows": 72
   },
+  "thailand/2027.json": {
+   "sha256": "66b50b41dc87cdda9968fa6356bfdbf929b35770a8e547509b652e0c0f54ba6d",
+   "rows": 58
+  },
   "vietnam/2026.json": {
-   "sha256": "0e2898a891c6136b632158426dfb96eeae8355740267a111a9d78677e789224e",
-   "rows": 55
+   "sha256": "07d9356a46d81a501d76baa7874b352359032f9fc7d7082066d9c4ed3652a7bc",
+   "rows": 62
+  },
+  "vietnam/2027.json": {
+   "sha256": "03ef3e38c0ba561634e3cf5282d6a8192f1af68ed6e804fcae5288a81f79d17f",
+   "rows": 60
   },
   "philippines/2026.json": {
-   "sha256": "3579e2d168603c9a4460ceec7bfc57663de33905ab284b5ca4e600297ddf37f2",
-   "rows": 44
+   "sha256": "b8d56b5188e9d851e7c4802025068c8bdedf8fa7c63a1ff4c48bcdd4dafe5ceb",
+   "rows": 52
+  },
+  "philippines/2027.json": {
+   "sha256": "05ebca46bf91a7553216b24d595d7a85e75a3e39accc4eff5c9f4d6225deb9f9",
+   "rows": 37
   },
   "pakistan/2026-27.json": {
-   "sha256": "1f3a7c8f6d3002b5013d919ece535d30bcdbbc22aa0eb713b5c0468966feea2c",
+   "sha256": "3c348d133c7b65f1a04d3835d4a8888d152506947e002318955402fdd6b6fe55",
    "rows": 68
   },
   "bangladesh/2026-27.json": {
-   "sha256": "0443ccc6f6cf3cd716fa2f3900c1a803a714257bf75b57816078b376e2b8ef4c",
+   "sha256": "f9aed985c269689e324567d842445802e3a68bc9ff8fffc7fec3e3239d5bc8de",
    "rows": 65
   },
   "sri-lanka/2026-27.json": {
-   "sha256": "28ba9f837e47f76ebe01a5e40b971a696c4ec6f608724d23052016501f61f4b1",
+   "sha256": "f68098bd628baebb4d08825db027ed779b27b2f68a755cb959924cb48e933c50",
    "rows": 46
   },
   "nepal/2083-84.json": {
-   "sha256": "4ebe7e71d09f0573f1015c169905cf031645d62290b2c4acca41796f6caed2dd",
-   "rows": 33
+   "sha256": "6d37e9302b6ae5984adead6c16dd9eeabbad111053aedc32867c1a061c89f4ca",
+   "rows": 39
   },
   "jordan/2026.json": {
-   "sha256": "f2751c135281802d9d40c53cc4fdd80dde6f4c9e140fb49496516def2800a9bb",
+   "sha256": "bab121a42248e9af92f5d35e34c5edd6c682bf294943c7b85fe31b1ad9aaadcf",
    "rows": 56
   },
   "tunisia/2026.json": {
-   "sha256": "e25dd8ea11e6234ea58b5126b899e1e3b4b2442c4e20e328ce8f030fc0e86c60",
+   "sha256": "03a155e11018cb4c0bbbc83b7f4a3e456b79c39fa8b1dd88319e78c7ddacd0b7",
    "rows": 54
   },
+  "tunisia/2027.json": {
+   "sha256": "2494c42d2ce0fe0f27d8e46c8001d7ec947ec0def478caff3f13b6c0fe3a3b75",
+   "rows": 50
+  },
   "algeria/2026.json": {
-   "sha256": "5fdbd389f8535a1f30297d2ad30fa7ecd3c22649e074bb89f316edba8be4df0e",
+   "sha256": "2c9f3d6383b9a46064c07471bb2f0190bc4180b53b4bb9c81d411833c6fa6360",
    "rows": 39
   },
   "paraguay/2026.json": {
-   "sha256": "6b363820b5746a6df18ebb5860f2daad9b04e993d7a37c6604cf06956b082b93",
-   "rows": 46
+   "sha256": "a7c43ee98d696612ab790c31864b07c2701deae006125301b68e12d59e30d8e0",
+   "rows": 50
   },
   "bolivia/2026.json": {
-   "sha256": "dbaebd8cbbc6ff14fa7ec599ab58df248bb011b08dbfe598cc47a32a49067790",
-   "rows": 47
+   "sha256": "54e4e8843ec5ae803b498a27b8758aea093091bd0bd8fbf37bcfcc0c426f6f73",
+   "rows": 63
   },
-  "el-salvador/2026.json": {
-   "sha256": "e4dae77dbab551f010fe67fdc128dcd11ef93e70dc748d02226a7c288a84fe82",
+  "bolivia/2027.json": {
+   "sha256": "d8484e125bde9e27f4e28338679e6a24d46e34aef1872f40427d66d686c85599",
    "rows": 28
   },
+  "el-salvador/2026.json": {
+   "sha256": "9ff20080dfa680fc7888c6047de77a98fbaeb2b0b552746373113a863077bc24",
+   "rows": 28
+  },
+  "el-salvador/2027.json": {
+   "sha256": "a51d398a11ee9a282c50b52370d751714001632a91772e0352d85cfe65ba05bb",
+   "rows": 19
+  },
   "honduras/2026.json": {
-   "sha256": "e489792d7e4b8ce482c676c0f5ac27d7b9e788446f9250ad935dbf59394f893c",
+   "sha256": "3d677782993c390a55ad87138221ae1e7bb7f43733a50d2e138d945f9969b95a",
    "rows": 27
   },
+  "honduras/2027.json": {
+   "sha256": "a39ad628b8fe0ae551f8e2249eeaee82c8857b2c7bf422d19d81229fd885716e",
+   "rows": 19
+  },
   "jamaica/2026.json": {
-   "sha256": "2fd9e1c7761594ca10e4631904228c87c7644e4e7f2276e025bac2af015340aa",
+   "sha256": "4824299dadf726833678b10e724b66fd78062e1d1523151793cb41fd927bcd65",
    "rows": 32
   },
+  "jamaica/2027.json": {
+   "sha256": "b24e03c4d00bc888db22bec8333d0a04e311fa60af6176323572fa487e675b33",
+   "rows": 28
+  },
   "trinidad-and-tobago/2026.json": {
-   "sha256": "71d3692a5a36b20266ba28c4c763429e96b0315654c503cda242399af909dbda",
+   "sha256": "e5755de867e94f7a2d0211dc368a33cdbc40e7218ef0715941527d80099385fc",
    "rows": 22
   },
+  "trinidad-and-tobago/2027.json": {
+   "sha256": "c86d3434d609726ac01bfd76f5a3e78b1e330aab3e395ff853ef98591ae33c84",
+   "rows": 8
+  },
   "egypt/2026.json": {
-   "sha256": "3efd4a925dbc94fef6e549d13dc02e2e51873ffe2be4ed484205cd22b172e8f7",
-   "rows": 51
+   "sha256": "74e9d1818afc1fe6393d38e3c4b23cd1e7fdc15f88bc8fb53397580aa438d143",
+   "rows": 63
+  },
+  "egypt/2027.json": {
+   "sha256": "f90254c1cc042a923e6ef21c38af71e97630738eddfcfbfd79f287f394dcb11d",
+   "rows": 6
   },
   "nigeria/2026.json": {
-   "sha256": "8671f6e3ca4271c58faa8e1c778007d615bf2fdf1ee085ca71873fe949cd21e2",
-   "rows": 37
+   "sha256": "3fc046eec2a9cac90573acd5d00352d3289d0189421ba66fe76d05c6023e0e8b",
+   "rows": 40
   },
   "kenya/2026.json": {
-   "sha256": "053897186544ea4018a58d5b3a664eb0b79b3022f07c0c61a2646761e256f8b7",
+   "sha256": "41edf3e29f93ebcafb9c0e56f6cb217f729b6ee77dbfae3044c163393db0a500",
    "rows": 51
   },
+  "kenya/2027.json": {
+   "sha256": "824247ce7a1e921a8125e4e186066683fce16cd1e264dd88d3613a9342c79827",
+   "rows": 44
+  },
   "morocco/2026.json": {
-   "sha256": "d6abebfabce5e32d8a60a3e27c8890893c823668d4e6899d26c1a21725c095b8",
+   "sha256": "5624f169099d5bbfd36ae1ee2585f4fca90fdba6f8f5213b5b75ee232940cdb2",
    "rows": 32
   },
   "ghana/2026.json": {
-   "sha256": "ce716b7fb4aa0a58dbd45f06a9b093a13dba3d674769daa21a9f45f10f47ab1d",
+   "sha256": "5689ce83de78255d961927d8b73a99fec63f8278440737e5a85b82e2010fe2cc",
    "rows": 65
   },
+  "ghana/2027.json": {
+   "sha256": "ab28eb35c440f96d48c695d8bb60377aebdb8896f41ecbe0a3f584fab58dcfc9",
+   "rows": 4
+  },
   "peru/2026.json": {
-   "sha256": "eef22d9bcb96c8df4aedddb85d6425085e302e379bdc226ee13b0b9dc7d1cf36",
-   "rows": 67
+   "sha256": "5f3d63144f58766b5f414a25831402e41cbcf5c16ae81c53fbebe1756b709470",
+   "rows": 69
+  },
+  "peru/2027.json": {
+   "sha256": "3764c7ade5c9f536bdfa6e1290e5e9c261ca1b8e7c8d84baeeed3059c39cedfd",
+   "rows": 39
   },
   "uruguay/2026.json": {
-   "sha256": "5a7583f24bd94674582e9048d7c642c5a02ac2bb16864257c9b047d96e2d1d30",
+   "sha256": "63d2fe5abaf8a0a2b3bfa1d8e1b18bde98dee9efd5cf81eabe189c7998f396a8",
    "rows": 57
   },
+  "uruguay/2027.json": {
+   "sha256": "9994e46687e189684c62791453c85ab0780fc45df60cd77dc4338d174dde86be",
+   "rows": 20
+  },
   "ecuador/2026.json": {
-   "sha256": "3ca6cbd94851632ee707d71ebc6b4810390fee9973194966d58aaa4cf7cb8d1f",
+   "sha256": "8310d4c9310d23fb593899722f9e35e8a94c6e15d1e1654986693b95f50feda5",
    "rows": 38
+  },
+  "ecuador/2027.json": {
+   "sha256": "aa66a6375577f3347c96b4cd3697507e29b03b90a1be64971babaf505959e3d6",
+   "rows": 3
   },
   "panama/2026.json": {
-   "sha256": "7e1d09d9db396d2b59369de6806d74c23256bc6a6ab8bb558073070941781ecc",
-   "rows": 38
+   "sha256": "5cb6dd07c717dbc637fca35a577bfb420daa11dac5496267f581a576d22e38dc",
+   "rows": 48
+  },
+  "panama/2027.json": {
+   "sha256": "1370fdc2b2639cabf0538205079be5d4df8dd27db0901dcefc9772420e0317a7",
+   "rows": 37
   },
   "dominican-republic/2026.json": {
-   "sha256": "a329451e8c405c9d7043128dc46bc7461f5b6fd489a80bff37a33fd7165cd796",
-   "rows": 46
+   "sha256": "48c8f120071e5218a1433be1d9e5376517808a20d11db075b5d2b55049d4d361",
+   "rows": 53
+  },
+  "dominican-republic/2027.json": {
+   "sha256": "4cfc2c9e3f1c5af4cc32aa8388dfc3a7e5b15c1ab37ecbff487395fc49cf1f51",
+   "rows": 36
   },
   "guatemala/2026.json": {
-   "sha256": "e011683b43660f623944f6649fb878577d4157a28501e521bb162f6368cbd2e1",
+   "sha256": "e8b159dd75abb2bb6beeeef72bdf79515c11f11e0ce66a81766f4efc09a58483",
    "rows": 19
   },
+  "guatemala/2027.json": {
+   "sha256": "8b8b8af1583f773b11be2cb165e82df50dc11f01418c49d669defd1c8d487962",
+   "rows": 5
+  },
   "kazakhstan/2026.json": {
-   "sha256": "812775e34e0997b2e507981f9e50ca9cad18896401343550dca66b9f6e19ea49",
-   "rows": 107
+   "sha256": "e0fdccfaa1d3681d26c9a81408289dade4ff8abd96f4c05086e1c5efea0cc2ac",
+   "rows": 109
+  },
+  "kazakhstan/2027.json": {
+   "sha256": "77e60bedd9f6da0006a1f6850483519b1b8b3d827f4a548a65142951cb394bc0",
+   "rows": 103
   },
   "georgia/2026.json": {
-   "sha256": "4e12a286dbd420ed7cec05fa01deeb0ed07940f0d9cf57940a08b3d49b2de937",
+   "sha256": "1932dc436d96b73564fe08ceb5cbbef3ece8e897be7b5b9b8b0ddf3852fbf316",
    "rows": 53
   },
   "armenia/2026.json": {
-   "sha256": "95de9b646f20482be173ba9dda4be48721e792ddf20afdee09e22ec34065fcd5",
-   "rows": 58
+   "sha256": "89f2e45c4b0af7a27fb9559275e32a9ccb35553a2e027e5eeebb6af5e98e01f0",
+   "rows": 62
+  },
+  "armenia/2027.json": {
+   "sha256": "7b2dcd3c1cce4ed6db73f8b11fb831f2610000c905289757bef58523f2c06eaf",
+   "rows": 47
   },
   "azerbaijan/2026.json": {
-   "sha256": "c0c714bdae4cb8f5b8a40f5cf8458a89198e0f971c7e187816d78e7034ec504a",
-   "rows": 43
+   "sha256": "738976cba9fb3983d2ce718b9b1a16ffba7a195cd66302f1a2ef491f9760f8de",
+   "rows": 62
+  },
+  "azerbaijan/2027.json": {
+   "sha256": "2330a5e5b118b379b0aaf40809a0bef0cb0a9df83f3d1991276cbbd31068e06e",
+   "rows": 6
   },
   "uzbekistan/2026.json": {
-   "sha256": "e22eff227ae68c5418090694597a5c9a5a9c6258bf7916fb5a9523dfc79df1f2",
-   "rows": 34
+   "sha256": "b9f726016aac8a9265d0247338f9b1ab9686e534f3d8e26b4775b141954e2582",
+   "rows": 35
+  },
+  "uzbekistan/2027.json": {
+   "sha256": "5279d4a7510dc22896c5133d94d31a0245984187e1d205420dabac4252590263",
+   "rows": 17
   },
   "russia/2026.json": {
-   "sha256": "1cdaa62fc5b3c5cd994c4dc926add2fe8097d178ecc66f7f4c289b0721d6cd9e",
+   "sha256": "1f2500dc06194e04297c8f083c63938a945d1856d8e3d2a49c9e3b47d2b45405",
    "rows": 27
   },
   "tanzania/2026.json": {
-   "sha256": "0c1cb80ef4b456fd2399357a9de3504a121f8a926d1cfa8dc8aef52ce59ee519",
+   "sha256": "77d427644b17c2d6a325cd2239c60cf279bc4c5ccf3cba8b99296091d7da6564",
    "rows": 70
   },
+  "tanzania/2027.json": {
+   "sha256": "3c5eac609d14b7d10386de1c81c30433142f3d274a128c90e367b291f05d6051",
+   "rows": 62
+  },
   "uganda/2026-27.json": {
-   "sha256": "d98edf2e6aee674453c9d0b3b1e2193d1299da84d6174895a37996460d8d5eb4",
+   "sha256": "03ca2f33e436b14440a9d5f01cd9e9a71d2403abf5442904d87fae2888bce1d4",
    "rows": 24
   },
   "rwanda/2026.json": {
-   "sha256": "4606cbd1d24aa13cd12df176b92dd599753eb09c4a01fbe71052ba8e07462588",
-   "rows": 64
+   "sha256": "541f44a69c56727f43b311a8cca2628140a0bfb825ebd74e4648082f9177dffa",
+   "rows": 66
+  },
+  "rwanda/2027.json": {
+   "sha256": "a11ffe747ad01aa7fcb9ff238b91239884fcbaeb088f5d5c2c48d55c24cc8bb0",
+   "rows": 59
   },
   "ethiopia/2026-27.json": {
-   "sha256": "76e353e82c73d67b66000f4ba934e0c61f035d971976eb683b934986f9f6ceb8",
+   "sha256": "0f6b10cccf98c107fe137bd1be8e31b3abea70e48ee6459aedbbff72ce0d72a9",
    "rows": 41
   },
   "mauritius/2026-27.json": {
-   "sha256": "7a83235423f4020286299c8f9e2928b2b56bd001f80cc5ca2a87dda43586cb5f",
-   "rows": 32
+   "sha256": "52e7897ae24901c86e19b8c03d8a6cdea7600c43ba1430ce807a61cec2e5ff1f",
+   "rows": 37
   },
   "botswana/2026-27.json": {
-   "sha256": "87461995b68ffc4128a361ce483e35e38542848ea07e858b60294376ec6b715b",
+   "sha256": "6bf7d8cd468cdbd1d9e3669ad12514262d4dd68b3aba66a45f1a69e48a635781",
    "rows": 37
   },
   "montenegro/2026.json": {
-   "sha256": "44dff37bc9a9619b755e8691d5941c62a7facb10f9ce56d79c5bfbb398b7500b",
+   "sha256": "5ead805f48665030a605a5012314a4f9b9749bb7ff0731be396114fb06ae695a",
    "rows": 52
   },
   "north-macedonia/2026.json": {
-   "sha256": "d17e571d9e5645a581d362248328527a78935d4acdd83aa189b5fa764b9ab9fb",
-   "rows": 30
+   "sha256": "ee8db276ce5b2b0c09a3477ad23d1216e4c25946138905ba1215b869de40f504",
+   "rows": 33
+  },
+  "north-macedonia/2027.json": {
+   "sha256": "a120315000e39af1366100d485dbb8070d8ed43e4058de6efdb426312ee279be",
+   "rows": 24
   },
   "albania/2026.json": {
-   "sha256": "7f8c10f38a559fe8a09a05b0da22b7807402c40bb847f5f8f41b3ddbab91b9e7",
-   "rows": 28
+   "sha256": "568d0a88597c92b5c369c7a80a963e0e43a0e7951086708594fd8770c4be3539",
+   "rows": 31
+  },
+  "albania/2027.json": {
+   "sha256": "378458a5e208d9f3bdd6213da7e39138a376897d8d1ca8f18b8c96ef697df1cd",
+   "rows": 16
   },
   "bosnia-and-herzegovina/2026.json": {
-   "sha256": "199ae5417eae22cd7423c575fa6334025e7e7deef6d1079df144113a4ae383f9",
+   "sha256": "a59b79d58c0eb4826b6b76419f78aa06d9a1b567d77e9ccce1ee6e1e9877ae11",
    "rows": 18
   },
+  "bosnia-and-herzegovina/2027.json": {
+   "sha256": "5373fe95cbfe93763ce8233855f1b40c5e4115a6ed1275c510f85622b9457412",
+   "rows": 14
+  },
   "moldova/2026.json": {
-   "sha256": "0763c2f91a874e16a7a033323663fea4718ede295d61b8a3e2560da1b50bfa0b",
+   "sha256": "9a824b7404c7c340f8be6e52ff9f921198a3a0efca871b3bcf695e07d6f0a718",
    "rows": 19
   },
   "kosovo/2026.json": {
-   "sha256": "c8fe40a10b4a2def9700a49163a1a23e71f1f5d6e0d1d4e49d0734692c84d17a",
+   "sha256": "064b7be24eb56c177c33a6b3534acb1c3bb4f8a2983fe3957eb95f290307549e",
    "rows": 20
   },
   "andorra/2026.json": {
-   "sha256": "7b9bcda5ea7963699155485066f1a984219b2cefa28be2e0db57a3f74eab275d",
-   "rows": 18
+   "sha256": "20f6dd4e475ea706253c7d5fa1d1a7a8d57cb4c66080746a936903ba3ae3bb24",
+   "rows": 24
+  },
+  "andorra/2027.json": {
+   "sha256": "6138d8a57628750d118f49289551185ccad488a942322a1c96cbd014a9e6d3b1",
+   "rows": 9
   },
   "monaco/2026.json": {
-   "sha256": "7eafb5f74d257f13b1774c8b8b19b24d601b4fb0cc666da9c8804f7e605e8ec3",
+   "sha256": "2b431ed5dcfadb3e2c91b1a9febdd8d363e01c630cc692339354c3992c4dfb0c",
    "rows": 32
   },
+  "monaco/2027.json": {
+   "sha256": "d643e46988f082c2a420ad21a22d30f380af48f43b0dc70863c31c1ab2224152",
+   "rows": 25
+  },
   "san-marino/2026.json": {
-   "sha256": "a46d3f12e93d9608382a523916047163d70c5bc0b31da4596da013720866d1e8",
+   "sha256": "6e86196a819cebd295e2ee8543b4553c4f81962e67075a1c8df7bf21c1e5bb1f",
    "rows": 18
   },
+  "san-marino/2027.json": {
+   "sha256": "90cf98586e85026eff8db65c0ca345081e8c64270e1261611379a19941635f35",
+   "rows": 16
+  },
   "hong-kong/2026-27.json": {
-   "sha256": "699bcad7cc7bc5c02946c1df8c730229d2ef6d3b59a1aee645967e4d2ec2ceda",
-   "rows": 96
+   "sha256": "d4841806b242bc4102200d1f5159471ec1c42aa6f0845bbd312d4b39d8606616",
+   "rows": 97
   },
   "taiwan/2026.json": {
-   "sha256": "1345ab7356cb0532d3aaaf4a278df13bdd64a38a11437b0e4afd32cf19221f35",
-   "rows": 100
+   "sha256": "9396677203bbcc9ba06f83adaca3cc34739d5ff8f039a8caec582c78152f8f35",
+   "rows": 165
+  },
+  "taiwan/2027.json": {
+   "sha256": "0164445dc8ce4262e0058ce164970f1f64c042b7b9b933fc28e1ecbfe8a0855e",
+   "rows": 95
   },
   "macao/2026.json": {
-   "sha256": "c49415b08767ba0d0de0a963d4b5c8cacb35e7cfe8cc0a70ba31fc4359e76dcf",
+   "sha256": "c6923ba83ae43301ec1490dfa5e49c871bcff1f82bd6acefbaf93c91a6fe0df2",
    "rows": 19
   },
+  "macao/2027.json": {
+   "sha256": "2b8df5bf6a69dea2e9a68eb4be30631fc6921c706531ee3ec17b7e1b47675162",
+   "rows": 4
+  },
   "cambodia/2026.json": {
-   "sha256": "2941b5f258fa104acfedb6573cfde7e55c8be85c3da521695ed6a528443c2602",
+   "sha256": "710418b0b70018c8eab4d78b682de01a665f0899b43e43aa1cd3fae59e7119ef",
    "rows": 36
   },
+  "cambodia/2027.json": {
+   "sha256": "11a8509e0f793c68519f381efd9253513c97682890c0a105d321012501877f8f",
+   "rows": 27
+  },
   "brunei/2026.json": {
-   "sha256": "a369f14f565e7b5ed309022e5d4c116f7c698411dd2b7f7643e371287c6837d9",
-   "rows": 28
+   "sha256": "c1b7d54f9e7a41ba3928dd7e143610ee84eb37366baf0d100010e6c85adcedc3",
+   "rows": 36
+  },
+  "brunei/2027.json": {
+   "sha256": "2175eae3435b79c803ff134afdb43991b28e6df859ad9fdd25582d924045185c",
+   "rows": 21
   },
   "cote-divoire/2026.json": {
-   "sha256": "f47480497671943441092a6c62bf23aaf074441d9b82064fe174f897c6ceab38",
-   "rows": 76
+   "sha256": "6955bf56376372d8392686090e248e9173eb4b44751ba4a946036c49520c9c7e",
+   "rows": 80
   },
   "senegal/2026.json": {
-   "sha256": "c2a6b6e47848b9f4854dcc9683cd0ed8746c1c53127b1c60058e245f7a6fe2c2",
+   "sha256": "13876c49e5c73308cad68ff8a383d2b85f4ffc90399b62e3cba2a868fa302a9e",
    "rows": 51
   },
   "cameroon/2026.json": {
-   "sha256": "05a3a9255bdcce8574d239bc3ebefbfbd67883bfb91c7a7c6a981cd838726a52",
-   "rows": 50
+   "sha256": "23235c2b74a6e878530b14ce9ebf2e4dd6f5ef9fc4e98bff916494687dfd8152",
+   "rows": 60
   },
   "zambia/2026.json": {
-   "sha256": "e83830db32ae41fd94a4e98af59382a458fea6130dfa16ce4f5ef2ed28065844",
+   "sha256": "3906fdb37dca9a7b46956752e4bce2f878dae5026ece3851a8a737394feaeccb",
    "rows": 30
   },
   "zimbabwe/2026.json": {
-   "sha256": "c9b8f6aec3b876803641ef6013b8ee9b1bf58c891e08d77d93de83f1ff18414e",
+   "sha256": "174d9720cddb65a8a75b91495c19239615953ca96656bc8e2b5ee61b19ac17b7",
    "rows": 22
   },
   "namibia/2026-27.json": {
-   "sha256": "9c840b25ded6171b1d016732660c8be0ab3a17dc9bd9786cab094b96fa8c80a4",
+   "sha256": "7f9e74227ab8243c2183f29753e66082018f802cc58ebb23469e69dbf0b9eedf",
    "rows": 22
   },
   "bahamas/2026.json": {
-   "sha256": "5a3c989949c43c32e7ceb9fd11e20beb4d96c54ac16e129627d887fde24021e1",
+   "sha256": "8448566290c908709ceed63d632d058f6ca94bea91f1938ad6875fc6b8f5a5aa",
    "rows": 47
   },
+  "bahamas/2027.json": {
+   "sha256": "17789760805c304bc72e7c29094050d1904469135661265d66c79012ef7d67b5",
+   "rows": 39
+  },
   "barbados/2026.json": {
-   "sha256": "df7a26bf86a81eda481ef5162947cbdbc94ac052de9fa37c384cd19db4c8d596",
+   "sha256": "48b5667ed71eec923fd8fe0d7d02a6af45103e4bea5c746dcb9183b6d0baebcd",
    "rows": 59
   },
+  "barbados/2027.json": {
+   "sha256": "58a98664d944c6c5327b56977c8e4da45cfbb0a13651502b94f388411d0ab48a",
+   "rows": 36
+  },
   "belize/2026.json": {
-   "sha256": "a4e9d7a5af37e0b56571241271b67542b426975ea165f8afcc07a965fd59856d",
-   "rows": 32
+   "sha256": "c5749313965a7acb9c0b2aab858f66fcd482aa11372fe52a5c15147e0abb61d7",
+   "rows": 54
+  },
+  "belize/2027.json": {
+   "sha256": "c0a0329b4a9bc6c19ca3484d7a4f85dddfa7bf69c9e4515015cc7683a67bce00",
+   "rows": 54
   },
   "guyana/2026.json": {
-   "sha256": "eafb74e8c6b68454bac891f960bf55e03726d8f5e068dfae3d9b59060bb8ff4d",
-   "rows": 38
+   "sha256": "b4886076b11ba1e850acec71d645e1c84682abe26ed848a8c9499e991336f32f",
+   "rows": 39
+  },
+  "guyana/2027.json": {
+   "sha256": "5aa21c8d027d8e69a83f0db67b70667e7064646d3383c3e46918d8f2868f2039",
+   "rows": 32
   },
   "suriname/2026.json": {
-   "sha256": "543ebf732e591a51c02de9a7e66157857da1cb9f744711809665a574d4fbb28f",
+   "sha256": "47d13c035b103cbe154780c01cc08b25141b12ebdab9ba576764e6675fb805e5",
    "rows": 29
   },
+  "suriname/2027.json": {
+   "sha256": "35987533f8af9bb8c7ae7f03022b60db3270b03bac6b7defa93df0d02850dd84",
+   "rows": 27
+  },
   "haiti/2026-27.json": {
-   "sha256": "3c938b262af6e14f0013163a32f37a5a0b21aba07d0f2cddf8bced1b0b2a8efe",
+   "sha256": "cb3e35427c1428909f91b91e88b99044bf0162d439c358816d74824c92017619",
    "rows": 50
   },
   "kyrgyzstan/2026.json": {
-   "sha256": "2a365628b79decdf4960dd63325293a9e8e8b121d8f906689a2ea772d2ae2368",
+   "sha256": "dd1b8dd29f67e86b23c93f342bca5c33cef3f57977fb4549d953fbe20a863362",
    "rows": 61
   },
   "tajikistan/2026.json": {
-   "sha256": "b156a8832f3037bb40d9a92c70b3a7e6754a83cf6c9902695c08ce36a8473959",
+   "sha256": "28135ba83d18ef8be018980ea81e04ee61d2845b733b09e492fdf641723c6390",
    "rows": 37
   },
   "maldives/2026.json": {
-   "sha256": "45d659e6f1899b62d948815daee95ba22661ad81abae150dbde98e5f0b3aa7ce",
+   "sha256": "68ebc9716e9789fc2ccc4db1b4528c1a1608123fb94788e76de30c9e86f669ee",
    "rows": 55
   },
   "bhutan/2026.json": {
-   "sha256": "6e75b4092b9baf318d3020fd8a5982894a16ae8db184bedcff12a74b4c5499a7",
+   "sha256": "94807ad0730856028fcf07a8a1cdd4397058b000d3a71c688b77be602a3d05d5",
    "rows": 50
   },
+  "bhutan/2027.json": {
+   "sha256": "d98459f75bea45b21e853e9fb506ee398f7b313657b0d4379f4f31433c3d9468",
+   "rows": 48
+  },
   "myanmar/2026-27.json": {
-   "sha256": "027ebcc070eb3db5b296dff80690a3ff8282cc033ba1f048fbfb32ddfcd89c4f",
+   "sha256": "d12ea904784c151e089d51d2da69c0a37bae775fe3a9472bac134fce5db33dcf",
    "rows": 45
   },
   "madagascar/2026.json": {
-   "sha256": "60f1fb145bdc2869259b652a821369d7f3007d0f03bf2932dfaa5c3327624100",
+   "sha256": "c69dc09613cb7413cc192c75271a30dd9aad96fdef3856c9838076734b11d8e3",
    "rows": 75
   },
   "dr-congo/2026.json": {
-   "sha256": "e2a5b2f805ff27b43fa7bdc363b61b27034dec94d0577addf91f3dc60af63185",
+   "sha256": "c68330be6c97bfd571e72c634b0b874dbb34438fed3cc3a4bbd6fe5b1f41e6cd",
    "rows": 27
   },
   "congo/2026.json": {
-   "sha256": "dd14a886d4b7e0111797fa9723af628a313aff291bebfb4c2aa8ddacd5d2b888",
+   "sha256": "7bc74c159dc8e5b99d304ef03df140164edbcc4b4b6a3033e5ebcdc8d87b9f99",
    "rows": 43
   },
   "malawi/2026-27.json": {
-   "sha256": "de0f6707c88d92ddeb6c57c0ed619b427e596ae7b1da7c8df73db5da306a3725",
+   "sha256": "c846fe231d0639ba5bb6a84dcb3a4f2bf04527b2954066365d02baa1d36661b6",
    "rows": 19
   },
   "fiji/2026.json": {
-   "sha256": "32fca35e928deb16378825566e5f56a749fc0a732a882aec403ce1b4edab8d45",
-   "rows": 53
+   "sha256": "81d6c68637484445b76a6814c6894349c1d02c20adb238bc0f16aa5c6bf46e13",
+   "rows": 54
+  },
+  "fiji/2027.json": {
+   "sha256": "fa95dbdcfabaa9ecb1a64137179f77d60c0358e44abbb2c9c54d3ea37b505804",
+   "rows": 2
   },
   "papua-new-guinea/2026.json": {
-   "sha256": "7b35b225cd66d51a8ddee491ca68caf2f733008f370d0174950c1159312a6cf1",
+   "sha256": "d3a50a87ed885701b2a3ed5d5be2eee14b0f6ee0ff15d939c8b4a65984342df2",
    "rows": 54
   },
   "samoa/2026.json": {
-   "sha256": "536e192938af3902aa080ea0cab7d9ead4bb82b7634d07a472722bc0a4aeb16d",
+   "sha256": "460b668d88d9d1161632b2c7b2abaf0dad70a8ff763e0861f1ae937381cb3a9e",
    "rows": 25
   },
+  "samoa/2027.json": {
+   "sha256": "a2c6cb8e285f403058e547a088b08bfd76920d1a5e870b448e614f556e25eee9",
+   "rows": 2
+  },
   "tonga/2026-27.json": {
-   "sha256": "9da17f580d9ddb4fe5162a01f5fe5274fcba4e6bd565605ac664d237912bbb11",
+   "sha256": "9fffd83f8cbdde4674c9139df6ff8c48959c7d1563f86501ef588dfab62a5656",
    "rows": 20
   },
   "vanuatu/2026.json": {
-   "sha256": "0da729b8062bdb3abf3fb22aaed10fa80f13ff9f8dac4db193a7572575478f84",
+   "sha256": "32c3f2cd087d327b2681ee92ac90f96e0141d39220f1615f297a63b87675581d",
+   "rows": 19
+  },
+  "vanuatu/2027.json": {
+   "sha256": "fec3625d4f77401f6dde48764834d0eae6802fe4b6ede0bb6fe4bea7ab3a59c7",
    "rows": 19
   },
   "solomon-islands/2026.json": {
-   "sha256": "f56c6d6e3275bb62d27d0ef5fefc5eaa8fc1b12894558ac3f18bd36ca2c3ba9d",
+   "sha256": "0303bccf4a735696a08c141b245d50792b5e6e4d93eeb777cd1a86428a95c2b9",
    "rows": 33
   },
+  "solomon-islands/2027.json": {
+   "sha256": "97d42bed492f340bc73621475eaf0b132315fcd851504b537bcb556f8187fa98",
+   "rows": 2
+  },
   "eswatini/2026-27.json": {
-   "sha256": "42e8cd079642e5beeab763233298784e6cd24bf1bf76f5159df77d59a9ceff1d",
+   "sha256": "8b7593b330eae9f5d52cfab4c9ab6a1a22c3309043d0fbb92b002a6295a49241",
    "rows": 47
   },
   "lesotho/2026-27.json": {
-   "sha256": "a698f09503c775441a4dd5cb0013a8146a5158021c10a2d42e88a81a6509f22c",
+   "sha256": "8f6e0bc4a49ddebfc84c47c1c9cebc11de1cef7a4758b63c45ec9688578b7961",
    "rows": 28
   },
   "seychelles/2026.json": {
-   "sha256": "719552807b79809e826252e83dff8aaf42e0271d6c7489328f35cf5686cd841f",
+   "sha256": "48efc6079e19b44db1f7e627e134ad1da04060464aaa546cb437574d0b9d7044",
    "rows": 49
   },
+  "seychelles/2027.json": {
+   "sha256": "e33f12c1c67d5bedc5746a36adcafffd8d2a73781a808243ed696bf46225a953",
+   "rows": 3
+  },
   "cabo-verde/2026.json": {
-   "sha256": "98ffa1644924153bb971ac7e21e51bb48a38061715b26ecc9eb50e7971a3efb3",
+   "sha256": "5763e1f107eb13b3b3299581662bca76082303ca16f882305431964d8b1a388d",
    "rows": 22
   },
   "gabon/2026.json": {
-   "sha256": "413f12d00be6de0f3590be343f60527d6a95081e645c8fd68f09e42a7b9125a1",
+   "sha256": "3e9eab8e77f9ae5422dcbf7852a5e9ee5cce205a11421f0984e86983bfa4d80a",
    "rows": 41
   },
   "burundi/2026-27.json": {
-   "sha256": "088acdab3e97ade5b620a1827ae83298158c361452f896cdb756b7a7be51dbf7",
+   "sha256": "9fcea464e11648e6277bb887160af83f4f88444a1a6f8ed4f9413160169db7f7",
    "rows": 67
   },
   "djibouti/2026.json": {
-   "sha256": "ae6c8d729d72a0e9df4baa86a3629d5e19513da6fdb919b40dffe272b94c86f9",
+   "sha256": "e39632712e71411c4c3991aeb3636b364e3f9718f08c6e7b5453f8cb027cf1a5",
    "rows": 41
   },
   "jersey/2026.json": {
-   "sha256": "b36a4583b9df10854b87b7a301a84d0c6a978173312dc73d564c19e33466dd1f",
-   "rows": 71
+   "sha256": "660d44c4933b8d4955834d72aba1c54f506b3e7f412d6d28f9b0ef88d047eb3e",
+   "rows": 72
   },
   "bermuda/2026-27.json": {
-   "sha256": "984c2987326ba08f460ec7169d959a15faa0098bbd01aa60a76082e705b37252",
+   "sha256": "cdcd39c47ed3c752be99860b467987de17d4c17958d64793f2a2efdae6e51466",
    "rows": 56
   },
   "cayman-islands/2026.json": {
-   "sha256": "aa6fcf90d32bd77fa509537d8ede6330783a2357a795ab8b106a658e7dbc76a9",
+   "sha256": "08ee815485c78fd450900b0a88c4362b2fe51db69d99849f5fafeb086106d2ad",
    "rows": 30
   },
+  "cayman-islands/2027.json": {
+   "sha256": "46cdfd4612c3bd341eb858b62d08390982a8de00c787424ecb72dedaffd80ed3",
+   "rows": 20
+  },
   "faroe-islands/2026.json": {
-   "sha256": "8a3c035a353bdd8c6496f0d13585432bad7fb052c221a97d6e280dbbcc288a93",
+   "sha256": "884373d13bd714c040691bdb125f2f4cd1ebb91022348cac1f06c725212a4219",
    "rows": 133
   },
   "greenland/2026.json": {
-   "sha256": "75470c0e7bd81ef75f9c90589aaf406a9c8507c08594419005e22120e9c62e87",
+   "sha256": "090d9dc17871422d711e376b2672ea48ddaa3678d66b17e49425fa07d4adfb80",
    "rows": 31
   },
+  "greenland/2027.json": {
+   "sha256": "53cf8c957e2a5484da49e4ba73a36121796eb5a592cb04c84c39f00310303ded",
+   "rows": 7
+  },
   "gibraltar/2026-27.json": {
-   "sha256": "12ec0a7811e88bea5ff39c50f326184c759c96dce064631373c9e14959a0b75e",
+   "sha256": "3b5efa2f8b707baa061e3fe021b7dc3e1c6387b26b86956bc89e421978981214",
    "rows": 63
   },
   "isle-of-man/2026-27.json": {
-   "sha256": "ad71a764ec57333c86b11538be4d24a965ae5bfce23626814cedc8353d803e9d",
+   "sha256": "b20cafb6ef6a68313188110533c96cc354288abc2163e3213fd988a75df2a2a4",
    "rows": 39
   },
   "guernsey/2026.json": {
-   "sha256": "d1e7deead7517cb5d8cfec8347eeccc7ccc8e7d311b3d9595807f09a6068ccdd",
-   "rows": 21
+   "sha256": "b83fb130c5d2f1b45d48fb7e2824d8fb866383d2938f7e13564e8a30cabfe9d8",
+   "rows": 25
   },
   "antigua-and-barbuda/2026.json": {
-   "sha256": "03a13fa47ded82e901c15d5e2bee3e13ceee4eed80789b94f2cd60ab3b97157d",
+   "sha256": "84143fbaefb14bffec461a9b334ae91000442724257a60feb7b2c8fc35dfdea1",
    "rows": 27
   },
+  "antigua-and-barbuda/2027.json": {
+   "sha256": "c700594c03130ba9cf7a23dd05d738e754cf28e05891c4031243be03d49ad15c",
+   "rows": 14
+  },
   "saint-kitts-and-nevis/2026.json": {
-   "sha256": "7ce4d1370c38d1a08fd785fc80cfa3ea54e5b114a66671c32a1de62750468845",
-   "rows": 24
+   "sha256": "5131cde0d8eb5dee145145af94f07c80180e7b1c4cd50064826acf1b4ca922e9",
+   "rows": 31
+  },
+  "saint-kitts-and-nevis/2027.json": {
+   "sha256": "5261e6413bd889e279331901f913e9ab64c00a5c3568fb5ed0f3e7a007d47f37",
+   "rows": 20
   },
   "saint-lucia/2026.json": {
-   "sha256": "9a62275a4f97d988aeec29b08872682875872231182b42b9f4c9d01adf624aed",
+   "sha256": "98beb426ce2eef803b30ebbd13484105465e81fd8d7116498cab365a8f871c2e",
    "rows": 43
   },
+  "saint-lucia/2027.json": {
+   "sha256": "a6ae9a819272a284bb18a8bd7eeea670b1cd49c018677a72c797fccd67ecf0e8",
+   "rows": 20
+  },
   "saint-vincent-and-the-grenadines/2026.json": {
-   "sha256": "3520e146538fb70f842e59e12aafd1a5ab71f871d4a448d01802f1eaffe7b491",
+   "sha256": "2a81da88cb99aaec179993625c93a74ba7db9eee8dc3ccd4cdb7f0af2a6c0ac8",
+   "rows": 28
+  },
+  "saint-vincent-and-the-grenadines/2027.json": {
+   "sha256": "e922a2eeac43c1a387fd75450f62176a8b5ccbce777a040dee76a6cdb62e08c8",
    "rows": 24
   },
   "dominica/2026.json": {
-   "sha256": "f2e46b0cdf0c99071ba349f1e01014f395c40b6221e059e8104a4640382cffad",
+   "sha256": "fd1ff91ccddd9c840538e64cd19bcf9d806119cb43e9fb37178361a5d1d815ab",
    "rows": 24
   },
+  "dominica/2027.json": {
+   "sha256": "297f3423579f361af6474d3e1435363a1ad7e0ef37e64a2efed32da3c5cf6118",
+   "rows": 8
+  },
   "grenada/2026.json": {
-   "sha256": "d1690676d5b035d9383372f89524c258ee12505a160967dea417f22f93048a4d",
+   "sha256": "8df59fafef7800fd2cf9faec7a5a22900139aa2615a7468d3d3875f28824e075",
    "rows": 23
   },
+  "grenada/2027.json": {
+   "sha256": "76058982f3c3e1f323f7611cdf8cd39c1ab5827065f50d630835a4c9e4667673",
+   "rows": 5
+  },
   "aruba/2026.json": {
-   "sha256": "8ab58daf21cb4314a958c26753011581447dbc65ec054456adb0b7fcc0c8041b",
-   "rows": 34
+   "sha256": "2f7b1a42c155084999bffea81b21a64e77990eaf71746e1719d56b574ea29c6d",
+   "rows": 38
+  },
+  "aruba/2027.json": {
+   "sha256": "a655d6c0b032ad47714e369faae28a5f35c1dca0588c4fdc109ce6ccc5517c3a",
+   "rows": 11
   },
   "curacao/2026.json": {
-   "sha256": "db4010e8597a092ae0130c76ba748e4643af8f44d607e6c492d7c6a52e17e08f",
+   "sha256": "db30a64d32b0c053310162b7a1eadce1cc6c1d87db036d7c7b922de0ecac3585",
    "rows": 44
   },
   "belarus/2026.json": {
-   "sha256": "4e853b87e8b1ded5e1e331ae6264c3d66e2a3fe5b817fb839e06ab661750f97b",
+   "sha256": "d7c52aea06931e71f5f5226b007547201b8f026d035ab310bb8014e37f73e8bc",
    "rows": 57
   },
   "cuba/2026.json": {
-   "sha256": "8dc567d1be564f95d8ab3d1c2bf045eb9df8c5241b059b6488e2736c7334d271",
-   "rows": 42
+   "sha256": "902a296e282ba9a820970982a665f0e325f120db61f275ae7c03d45a565f22bc",
+   "rows": 49
   },
   "nicaragua/2026.json": {
-   "sha256": "76ab1e37df3a99e1abe3c8c64f1d9d5e1c4feb70641dab1bd00cc289645d926b",
+   "sha256": "49bdf425d4d135f8edfa9105bb5286da57da18339d7f2d27a1665f2bf8deb6fa",
    "rows": 46
   },
   "turkmenistan/2026.json": {
-   "sha256": "ebe1f83c4518a4fa17f18e96a7d36d01a19510945523f628fbd6333acc7d2a7e",
+   "sha256": "9d6717fce818f6e2ad03a5d723a32a5c27393f8686f4c4051654b33e3b6c6818",
    "rows": 21
   },
   "timor-leste/2026.json": {
-   "sha256": "569b0bf45395c3b351e49eb630d884f433fae8b2f72947aeca6dbb86565816cb",
+   "sha256": "7ddd1a1b7cf385ac5ddd5ef13c4a142fbf6c98d6fc57006214afd374b848106f",
    "rows": 26
   },
   "benin/2026.json": {
-   "sha256": "3c24be43bdad6b4297fc79c7160e473166992de39722510fb19caaf901e976aa",
+   "sha256": "915c66b6914795006ec1fc4df5e3674f126f03ab962ac9580549893c951f9ac7",
    "rows": 46
   },
   "togo/2026.json": {
-   "sha256": "c67160ee37c692d4bec1cc8e2684b98d8593e4ff22bba352251b3ef4c5d75eb8",
+   "sha256": "fb20126900f57f4c742564be1e2bab1b1ad2cee910f9ced5b72addd028fb45da",
    "rows": 51
   },
   "burkina-faso/2026.json": {
-   "sha256": "697d90f9ef0380cdb99465c21c0ca0379746fcffb8a587030cfae09a899940d5",
+   "sha256": "2f7cba9c762d1a4fc4002f2bf877dc03128f69aa7f8c6ddf12d0e5d69072c915",
    "rows": 50
   },
   "mali/2026.json": {
-   "sha256": "421d35935b3e221f105cdcb1d3e58a7e729da1d41e78634d6232bdeb8afc36d1",
+   "sha256": "98ddc7c955d41d0242a181fa08b55e82061a28ee1acc35194e58e92ef417e50c",
    "rows": 31
   },
   "niger/2026.json": {
-   "sha256": "d8a7b3cfbfd0189e3e936746d7f366847ff70d550c2dce6ad4b3c78080976121",
+   "sha256": "852dc3f657b6d0e5ca0a45dc87ebad42cc9209383d618b4cdf8397ee833de293",
    "rows": 32
   },
   "sierra-leone/2026.json": {
-   "sha256": "812b89d2775cffff324a665edfa032456f3eb77370a4c86b960543677efda7b9",
+   "sha256": "0d5d45067f22bb6e8304d2742c3b2d86e1abb5a3324a4dc53664cdb497ee4b77",
    "rows": 28
   },
   "liberia/2026.json": {
-   "sha256": "050b100e5d784bd58f9a1570ea75cbf74a7972266666fab5483df4feefbdff67",
+   "sha256": "906d4ce609cdc4e34c317dc19f8233a5ab62ed5fe24d73ad202c42332d754dd0",
    "rows": 32
   },
+  "liberia/2027.json": {
+   "sha256": "f84a8c24bce3de2ce18bfd533df8ea046b68f00caaeef9558dc8780a677f4a40",
+   "rows": 3
+  },
   "guinea/2026.json": {
-   "sha256": "adb124fb8cd5cb4f49fb6ec6696674ca04019eadf0d729f0723ae57d27b4dd44",
+   "sha256": "ec969b27a79550215bab611920965c7c090296f641aedf6f8697b33659fff33f",
    "rows": 46
   },
   "gambia/2026.json": {
-   "sha256": "d17affa147a111bb48193752dd814916dd0d716a790b309259526bdd00bac2c6",
+   "sha256": "c08eae0eb1ed510763d842563a396f285dfc93ade27d1e0e3dbb402fe22cced0",
    "rows": 29
   },
   "somalia/2026.json": {
-   "sha256": "8b326155e556763d84b74358f8cf1f3327d2516981447e5af87f59c8d58917e9",
+   "sha256": "0bc3bf67ca8c9a907f221a32bb65554e5623c37604b109110e54ff9949d065c5",
    "rows": 34
   },
+  "somalia/2027.json": {
+   "sha256": "e6380c848c356e73e57c66a545c052b84be6cd22e89d3b57a0bb3626bf29b12c",
+   "rows": 31
+  },
   "palestine/2026.json": {
-   "sha256": "c171ed80aa043772ff9937ecd69a46c7f23c16f7c92029c40ebc49bdfedbe5b3",
+   "sha256": "8d83909ecbf9d44b14b861fd7480fcfaf48ee424d94bd9e44d16a6428237fcd2",
    "rows": 21
   },
   "laos/2026.json": {
-   "sha256": "a14d0d462319254b48a7c07e2774e100c3e92d00208786e377849459a4ec6d2c",
+   "sha256": "f106e83dfa6cc30426eb0f3a14d2f01319d758a5911c3dbe1a05ee466d1ee7dc",
    "rows": 68
   },
   "kiribati/2026.json": {
-   "sha256": "39393563236ad97ecd05ca4455a742930b2b7a7e5e0a0d9fc5ae5ce285679a0b",
+   "sha256": "7ebc8ef84dbced19db2227a4b4a2aa92803c0fd482d042610b452108d5dcdb1a",
    "rows": 34
   },
+  "kiribati/2027.json": {
+   "sha256": "011ff4d546bc5db087d382fc0bab79ec8769a0fcce8416e87e6132b561d4a0a5",
+   "rows": 31
+  },
   "marshall-islands/2026-27.json": {
-   "sha256": "49cda9fc526e64241bcd34299e75affdf89bb0ddd89249fd00e102ad07853544",
+   "sha256": "06917880e717c07a4c2ad1162cdb51d0de72074d4df7e9e1e7e70cef4d04c850",
    "rows": 50
   },
   "micronesia/2026.json": {
-   "sha256": "acd574055ee4f0fa7fd42de157e10a54d8709e6274efafa56de141028c65bd65",
+   "sha256": "715a99fafea1971091a87cc0925be0b5bcd29a0929e1793ff96a2a0ffbe9cfdc",
    "rows": 35
   },
+  "micronesia/2027.json": {
+   "sha256": "bec352a320a7b26c3a6b8ee7a809110b773d402256f9ad4e5dd67ad8e6226161",
+   "rows": 29
+  },
   "palau/2026.json": {
-   "sha256": "5ed652a61b65eea57b5a570f8ac634c4b17f150dfe0cb06441016db16dcde4dd",
+   "sha256": "6e2a0c1b87d745334bb13b31df3ef843c92f31eece8e406cf63c1c08bc4d24d2",
    "rows": 34
   },
+  "palau/2027.json": {
+   "sha256": "8550c127d02f3adcb5aabc122f969da7a8658227a4ff8c6f7554e667ed52512a",
+   "rows": 1
+  },
   "nauru/2026-27.json": {
-   "sha256": "046117a2f0ae9adf61300409a932ca81d328af456f6ca9e72c11c2656b68b54c",
+   "sha256": "caa1c7fca11950b4b12ac505a502b11d7e1a0bbdc425f83033d5799b36b7654c",
    "rows": 28
   },
   "tuvalu/2026.json": {
-   "sha256": "01b4e4de759b56c645591c69c490fb5d422a99b30dc3979f8c6c2974e9ae3fa6",
+   "sha256": "c91b0349e26965cf5e095fcd3791d3d722d3f9b4ae3b245fe740ba1e8193d806",
    "rows": 27
   },
+  "tuvalu/2027.json": {
+   "sha256": "4bd05a9b8f1bd7e3d2ade127c6dc7e9e652d44eb221304e671e517bed50f6d8c",
+   "rows": 26
+  },
   "cook-islands/2026.json": {
-   "sha256": "75a22b849b8e8c74e2484ad4e1a628f2f271caf24e4096d1ffae7aedc7267a4e",
+   "sha256": "372b36f8ee4289192043164d8e63f6205403581ae538e96fb0577c0cdb2d4839",
    "rows": 25
   },
+  "cook-islands/2027.json": {
+   "sha256": "f1d11d13253903cc778df0e37471b96f8cc0a29bc472e284cf16b35bf1e46007",
+   "rows": 17
+  },
   "niue/2026-27.json": {
-   "sha256": "dd1db36fd29619cc0aa318ba5bb23a2b788074d46ba4106076808b9c075e7a27",
+   "sha256": "309bf6d638cb9810bece8a7a369257647a18021431be3dcd682ab96b471e5847",
    "rows": 18
   },
   "puerto-rico/2026.json": {
-   "sha256": "f08b083aea3cc763c6c4e7c6a38a3c7ad83a08d319a41a21e173f97ec78bc466",
+   "sha256": "abcf5ff56f1eae913e0403a868148241f99494b5c8e6dfdab3564f7cb1f843db",
    "rows": 47
   },
-  "us-virgin-islands/2026.json": {
-   "sha256": "75d6ada1b6c2464ba1ace2436a38c65465775d561ab91db45592559fdbd707da",
-   "rows": 36
-  },
-  "guam/2026.json": {
-   "sha256": "560f197c5589e7fb01da975e988817c60b502c641dcb4893593d474b5f9e13d8",
-   "rows": 46
-  },
-  "british-virgin-islands/2026.json": {
-   "sha256": "186f20d7c447f26665330beca6157870fdfe782081e595405ffbbad53f6d2f70",
-   "rows": 16
-  },
-  "turks-and-caicos-islands/2026.json": {
-   "sha256": "1b263b106dca8956041e3feadb0c3a6b1f7bff2d6b4fd44d4382c384ff7c02ed",
-   "rows": 16
-  },
-  "anguilla/2026.json": {
-   "sha256": "dc03619e65f20ba1085ceefc136a0762a8a5186902df1b0a131ed5455792c2f7",
+  "puerto-rico/2027.json": {
+   "sha256": "9b066d9116a4252f577f5cd2554cb1a1bce1180ab48619acc209024a15ee4d89",
    "rows": 17
   },
+  "us-virgin-islands/2026.json": {
+   "sha256": "7554b27d8fe1606da93b643f1c2dd772aa3b6f33cae8377b6ac64977ab3f7146",
+   "rows": 42
+  },
+  "us-virgin-islands/2027.json": {
+   "sha256": "2b6ef847485b4d065871484eb69249ace582b9a59c41c77f04f21e762c9af478",
+   "rows": 37
+  },
+  "guam/2026.json": {
+   "sha256": "ca407eb30131f030decfb018e22834d764d21309e3aa913de275aed9686bc25c",
+   "rows": 46
+  },
+  "guam/2027.json": {
+   "sha256": "b2a852277bae593690901821e34a0b7108befffc2d5f15ebb31caa9d25b1f469",
+   "rows": 43
+  },
+  "british-virgin-islands/2026.json": {
+   "sha256": "dd4022880f7347ee29c6a63cb2ec0e69a4a85a1154f6cda4c42b1b0f27209e13",
+   "rows": 16
+  },
+  "british-virgin-islands/2027.json": {
+   "sha256": "2a0f37531d0c5eac29d6d9eef56572180562a772428335e84bda90a090beb81f",
+   "rows": 6
+  },
+  "turks-and-caicos-islands/2026.json": {
+   "sha256": "f66f537a833433a121255a9eaa52d869a545a8d6f8a247f935adb2b732730538",
+   "rows": 16
+  },
+  "turks-and-caicos-islands/2027.json": {
+   "sha256": "1ae3d6c839cc7e52448fc37397377f7a2bc96874e2a213cb59032c1769e1b761",
+   "rows": 2
+  },
+  "anguilla/2026.json": {
+   "sha256": "d05e1e91396118c4ccdac11ee6e46cb3b6ed35b2646c96b85bb72da4f2e172f2",
+   "rows": 18
+  },
+  "anguilla/2027.json": {
+   "sha256": "7526f7d37973a50f47d88bc97fdb69b33c59133d2f34bfb8f5f1d661c8d2786a",
+   "rows": 7
+  },
   "new-caledonia/2026.json": {
-   "sha256": "0eaceb4578a7e36ab6b993c427103eb0c70b73b5a41fc1d9bc7843a48431ce2d",
+   "sha256": "8aa695c1da7f0cad6c6c263511efb928037ff80c111788b865f47ed7dad90b8e",
    "rows": 33
   },
+  "new-caledonia/2027.json": {
+   "sha256": "5dc510fa730aeb43f12fcd8d40e2986a794e659bf4d66f38adfac7803e43dbba",
+   "rows": 13
+  },
   "french-polynesia/2026.json": {
-   "sha256": "8f1e4f298d8b498508e244e8e6aa1a230a65cf78942c38f72dca998bf38ba46b",
+   "sha256": "413d5c3c1b57551adf783ab28dafa0001606783647c36e7744e4c0b17b927196",
    "rows": 26
   },
+  "french-polynesia/2027.json": {
+   "sha256": "ecf878b6bf4b4f156019199f987a751b438196494f2a367855f7869836382fe2",
+   "rows": 18
+  },
   "mauritania/2026.json": {
-   "sha256": "cdc812b9c07c0b6b3a99aee48c72373ebe01b6b4d53c2fc2b692bd72aaa10f99",
+   "sha256": "71f2aadfcc043fd8b41b83db0100f1b494a8f9e8e4556f1acc85f3450ffd88a8",
    "rows": 79
   },
   "chad/2026.json": {
-   "sha256": "8db9501b33244832f3b1ced627e715422127dd157571e68776a98d5ff3f718ef",
+   "sha256": "59583823dc1ffa9b1e6cdae61baef1f95f1bb0408c5fe82731054565b5d5d6ad",
    "rows": 50
   },
   "central-african-republic/2026.json": {
-   "sha256": "448d9670c89c328413377011ee9240a3f02c208daa5834d1c42bf97946dab4db",
+   "sha256": "5d1ffd14b1589f623be4459c9269284753553a2bb64e812691e61ab314c04cb9",
    "rows": 24
   },
   "south-sudan/2026-27.json": {
-   "sha256": "bc94b32d6c35c0a3a5cdcbc08d46b34ddfb7faa545a9e65f6490e4c790fcc0b4",
+   "sha256": "33f68045c56d581567ca5761f2adcfd4e5925d0eda464b162c7e920abb4f3b3c",
    "rows": 47
   },
   "comoros/2026.json": {
-   "sha256": "f913fbd67836a791fe7c8434d9b7afc210d255d63620cffd5c4bbc2ca679ab38",
+   "sha256": "d2b7ec06f5b4dc342cf8d7edb9ea3f8b5838a46b9fbe7d2c4eaa34799722f16e",
    "rows": 54
   },
   "guinea-bissau/2026.json": {
-   "sha256": "8ac9592d8247ef14b76ea589c474a3d02a37af669ddff983a586f4a5925a2a6d",
+   "sha256": "e60bc36634b5d228b9977620adf9f6dab1b3afb54f523f96b24f8feb8dfdac33",
    "rows": 40
   },
   "sudan/2026.json": {
-   "sha256": "e56108ab0a085da98b6979dafb4fdd60740f9120aa73003236fb78634320b374",
+   "sha256": "514170cf354e6f937d30ac5ded54cdf355b16778500b20f16c797ee072b7cf3e",
    "rows": 20
   },
   "angola/2026.json": {
-   "sha256": "4554aa20681087fcfaf15b5f3382668dbfa912f77f0070d6240b5466f09c0da1",
+   "sha256": "d66ec6b3d7677e1193902e0f2821cac65d35fa2353b106957d23b3b02757c85c",
    "rows": 58
   },
   "mozambique/2026.json": {
-   "sha256": "1899d580db8efa59640fd5728409121ef05821c009be1fa2ffaccdd3f1461632",
+   "sha256": "ae2405ebab7cf4f1d5da66564b99af1cf285a81a9f9d27b02571b5f3edac59de",
    "rows": 81
   },
+  "mozambique/2027.json": {
+   "sha256": "aee6d3a34ff3a745241d69812424eab3a3142c5b8d8671053f015f52220e2492",
+   "rows": 31
+  },
   "french-southern-territories/2026.json": {
-   "sha256": "a05564f2dabb4a325e5017ae4c94ed2797bc0c9a6f57aaa3a4e15e8f1a17d75e",
+   "sha256": "60552c3656a09e4d77eb6e696872344d919dc815080b6ddbab6a5cdd04782d30",
    "rows": 4
   },
+  "french-southern-territories/2027.json": {
+   "sha256": "6af3fd4efbe2f89e794c1439cfa8801389a45deb284dc311ae4ae698f369bf1c",
+   "rows": 2
+  },
   "pitcairn-islands/2026.json": {
-   "sha256": "a90c9778cb5d5409c715496456c240cbd8a18c59080567cd9bee7c7f8011b485",
+   "sha256": "17851a0aa66b18f47f8f188d873c0fb539722e192be4fcac40e488c8f6bccb59",
+   "rows": 2
+  },
+  "pitcairn-islands/2027.json": {
+   "sha256": "990bf584f978d8376b84f7c53a085790f9e32402bb324d6dda24fa0d0691d066",
    "rows": 2
   },
   "american-samoa/2026.json": {
-   "sha256": "ff2c3c7c011eef03b652587653b71e09948ffc1a12c228abcb6288b27920cd4d",
-   "rows": 43
+   "sha256": "319891f0a15595402c7644ca077370c86a2159550ab95babf1a04f378e176001",
+   "rows": 46
+  },
+  "american-samoa/2027.json": {
+   "sha256": "d01fca3b627296676a22b1fb46905ed37908e5bcd52da81826745a971a1f9ea2",
+   "rows": 11
   },
   "northern-mariana-islands/2026.json": {
-   "sha256": "56a542a1f31a26730589fcb4a711e316fb49943d4ca5ef305af33e64e98c9586",
+   "sha256": "56d4c70127abb7f7e2ca78df8d01451c9d95cfa5005833150061f310cbc4e2eb",
    "rows": 85
   },
+  "northern-mariana-islands/2027.json": {
+   "sha256": "6dda7cadf244530348ac520ad6f7528e7f7311169c8f0624014d63138623577b",
+   "rows": 75
+  },
   "montserrat/2026.json": {
-   "sha256": "69235b4672f62fe24992bb198415374c8ce6955fec94a6c5b0d619172d721d7e",
+   "sha256": "7cff1eab9e9448ee797fb81d463d5c7ffb75439bac34c52c1afe519b5ce4447d",
    "rows": 34
   },
+  "montserrat/2027.json": {
+   "sha256": "c8e348c97dfb49ff225f99eb06dfafd32a3ab408cd3868fcdab69f34e9b8689d",
+   "rows": 33
+  },
   "falkland-islands/2026.json": {
-   "sha256": "4e32a741e5bad4499c25ae05afc6fa2c9cf264a4b97de0a7cd7a9f0976db878a",
+   "sha256": "e674cf78f3a1a4c7182c30884e8a6703024aaa448173c27e50aca63e216598bc",
    "rows": 27
   },
+  "falkland-islands/2027.json": {
+   "sha256": "99a715c2250e9bfee8d4c4c2cfbdbaafdb1e7a06f5924de11362f1ce1718887c",
+   "rows": 23
+  },
   "saint-helena/2026-27.json": {
-   "sha256": "718939cca7a51817d5935dc4b95942f9a915911818a9d1f49c6d37c6fd86714b",
+   "sha256": "6e7ce982031c27d596a27619499d04b126a40bb8b0372d5201ff890908d2ba55",
    "rows": 21
   },
   "sint-maarten/2026.json": {
-   "sha256": "8d2f7a9e5373b48933ebc5a7b65f397faa0e717aceb5eac7b773dad53b0f78a4",
+   "sha256": "85e2c275ce379b04bebf58992f022cbb7a1607ccf9d9fd17eeb60391f9735c3e",
    "rows": 118
   },
+  "sint-maarten/2027.json": {
+   "sha256": "ada5252a035a87c6f202f83600b3f532c6b820beec9bb624a81a9d2b86544cb8",
+   "rows": 82
+  },
   "caribbean-netherlands/2026.json": {
-   "sha256": "aad0513e0c342a2d1c2a2c4b026652e73de21cf08325e3303de2a23b45ccb822",
+   "sha256": "527652782e3ebe70fdf97681ccda9819a946b4e92a72f7af456c4a511701cfe7",
    "rows": 84
   },
   "saint-barthelemy/2026.json": {
-   "sha256": "cd1b06ddbe4aa27bb18a9f90943d4a758d32b049e429a4c8b80e302caf3d659e",
+   "sha256": "fcd7f33291b9008c46d05395280962b730d1477d18fd9a01c2f8bfc09a22a71c",
    "rows": 35
   },
+  "saint-barthelemy/2027.json": {
+   "sha256": "b9f3e0bebf0d9929a8ee02c13f203029f3e3c1ae73fa3adf19fb933c2689c16f",
+   "rows": 14
+  },
   "saint-martin/2026.json": {
-   "sha256": "4c857b743b838dd8ae5b5d1a4e431e4923bf57f13bb1a9a2e87a94922b36eecd",
+   "sha256": "2f5534522af362862d97faac5cdf9b1a252c8bd2815bc213898145843f93f34c",
    "rows": 49
   },
+  "saint-martin/2027.json": {
+   "sha256": "928f036796553a799b575f531f91d574f4368a2d09e8fc9bfb7c17909a692ce1",
+   "rows": 47
+  },
   "saint-pierre-and-miquelon/2026.json": {
-   "sha256": "77a56ba4ed9c4cf3e40e5f8be623166bd85c05462653124e11f588ab37535d84",
+   "sha256": "2b18428b5214837f2413d03c0858815e06df8e4a0a79eabc2c5f0b44395f3a37",
    "rows": 31
   },
+  "saint-pierre-and-miquelon/2027.json": {
+   "sha256": "607a4533b99935eedd7c03679f184cb80e54ca3e86de6ced36af03d86a31e3aa",
+   "rows": 12
+  },
   "wallis-and-futuna/2026.json": {
-   "sha256": "e616a49c9ada9e23b4c8933b45d392f8e63d9652efdf0d1455a04c2b197da0ea",
+   "sha256": "c724c02583a1c81e25a554dbaa117a4d363f49e2b53a7b8c23c02d8785c7e191",
    "rows": 20
+  },
+  "wallis-and-futuna/2027.json": {
+   "sha256": "93996ce8558b96c7e1238050fe4c96143c1947ec9fdc36bb1087a08fd2546516",
+   "rows": 2
   }
  }
 }

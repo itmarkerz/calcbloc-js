@@ -248,40 +248,40 @@ Figures can change during a tax year and are provided as published, without warr
 <!-- coverage:start -->
 | Country | id | Tax years | Regions | Last checked |
 | --- | --- | --- | --- | --- |
-| [United States](https://calcbloc.com/us/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `us` | 2026 | 51 | 22 Nov 2026 |
+| [United States](https://calcbloc.com/us/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `us` | 2026, 2027 | 51 | 25 Dec 2026 |
 | [United Kingdom](https://calcbloc.com/uk/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `uk` | 2026-27, 2025-26 | 2 | 22 Nov 2026 |
 | [Australia](https://calcbloc.com/australia/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `australia` | 2026-27 | – | 27 Nov 2026 |
 | [New Zealand](https://calcbloc.com/new-zealand/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `new-zealand` | 2026-27 | – | 22 Nov 2026 |
-| [Canada](https://calcbloc.com/canada/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `canada` | 2026 | 13 | 22 Nov 2026 |
-| [Ireland](https://calcbloc.com/ireland/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `ireland` | 2026 | – | 22 Nov 2026 |
+| [Canada](https://calcbloc.com/canada/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `canada` | 2026, 2027 | 13 | 25 Dec 2026 |
+| [Ireland](https://calcbloc.com/ireland/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `ireland` | 2026, 2027 | – | 25 Dec 2026 |
 | [India](https://calcbloc.com/india/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `india` | 2026-27 | – | 22 Nov 2026 |
-| [Germany](https://calcbloc.com/germany/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `germany` | 2026 | – | 22 Nov 2026 |
-| [Spain](https://calcbloc.com/spain/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `spain` | 2026 | 21 | 22 Nov 2026 |
-| [Netherlands](https://calcbloc.com/netherlands/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `netherlands` | 2026 | – | 22 Nov 2026 |
-| [France](https://calcbloc.com/france/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `france` | 2026 | – | 27 Nov 2026 |
-| [Singapore](https://calcbloc.com/singapore/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `singapore` | 2026 | – | 22 Nov 2026 |
+| [Germany](https://calcbloc.com/germany/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `germany` | 2026, 2027 | – | 25 Dec 2026 |
+| [Spain](https://calcbloc.com/spain/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `spain` | 2026, 2027 | 21 | 25 Dec 2026 |
+| [Netherlands](https://calcbloc.com/netherlands/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `netherlands` | 2026, 2027 | – | 25 Dec 2026 |
+| [France](https://calcbloc.com/france/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `france` | 2026, 2027 | – | 25 Dec 2026 |
+| [Singapore](https://calcbloc.com/singapore/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `singapore` | 2026, 2027 | – | 25 Dec 2026 |
 | [United Arab Emirates](https://calcbloc.com/uae/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `uae` | 2026 | – | 21 Nov 2026 |
-| [Italy](https://calcbloc.com/italy/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `italy` | 2026 | 21 | 22 Nov 2026 |
-| [Portugal](https://calcbloc.com/portugal/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `portugal` | 2026 | 2 | 27 Nov 2026 |
-| [Switzerland](https://calcbloc.com/switzerland/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `switzerland` | 2026 | 26 | 22 Nov 2026 |
-| [Denmark](https://calcbloc.com/denmark/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `denmark` | 2026 | 5 | 22 Nov 2026 |
-| [Sweden](https://calcbloc.com/sweden/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `sweden` | 2026 | 21 | 22 Nov 2026 |
-| [Austria](https://calcbloc.com/austria/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `austria` | 2026 | – | 27 Nov 2026 |
-| [Poland](https://calcbloc.com/poland/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `poland` | 2026 | – | 22 Nov 2026 |
+| [Italy](https://calcbloc.com/italy/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `italy` | 2026 | 21 | 25 Dec 2026 |
+| [Portugal](https://calcbloc.com/portugal/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `portugal` | 2026 | 2 | 25 Dec 2026 |
+| [Switzerland](https://calcbloc.com/switzerland/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `switzerland` | 2026, 2027 | 26 | 25 Dec 2026 |
+| [Denmark](https://calcbloc.com/denmark/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `denmark` | 2026, 2027 | 5 | 25 Dec 2026 |
+| [Sweden](https://calcbloc.com/sweden/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `sweden` | 2026, 2027 | 21 | 25 Dec 2026 |
+| [Austria](https://calcbloc.com/austria/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `austria` | 2026, 2027 | – | 25 Dec 2026 |
+| [Poland](https://calcbloc.com/poland/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `poland` | 2026, 2027 | – | 25 Dec 2026 |
 | [Luxembourg](https://calcbloc.com/luxembourg/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `luxembourg` | 2026 | – | 27 Nov 2026 |
 | [Czechia](https://calcbloc.com/czechia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `czechia` | 2026 | – | 22 Nov 2026 |
-| [Norway](https://calcbloc.com/norway/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `norway` | 2026 | – | 22 Nov 2026 |
-| [Finland](https://calcbloc.com/finland/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `finland` | 2026 | 19 | 22 Nov 2026 |
-| [Slovenia](https://calcbloc.com/slovenia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `slovenia` | 2026 | – | 22 Nov 2026 |
-| [Romania](https://calcbloc.com/romania/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `romania` | 2026 | – | 22 Nov 2026 |
-| [Hungary](https://calcbloc.com/hungary/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `hungary` | 2026 | – | 22 Nov 2026 |
-| [Slovakia](https://calcbloc.com/slovakia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `slovakia` | 2026 | – | 22 Nov 2026 |
-| [Greece](https://calcbloc.com/greece/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `greece` | 2026 | – | 22 Nov 2026 |
+| [Norway](https://calcbloc.com/norway/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `norway` | 2026, 2027 | – | 25 Dec 2026 |
+| [Finland](https://calcbloc.com/finland/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `finland` | 2026, 2027 | 19 | 25 Dec 2026 |
+| [Slovenia](https://calcbloc.com/slovenia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `slovenia` | 2026, 2027 | – | 25 Dec 2026 |
+| [Romania](https://calcbloc.com/romania/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `romania` | 2026, 2027 | – | 25 Dec 2026 |
+| [Hungary](https://calcbloc.com/hungary/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `hungary` | 2026, 2027 | – | 25 Dec 2026 |
+| [Slovakia](https://calcbloc.com/slovakia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `slovakia` | 2026, 2027 | – | 25 Dec 2026 |
+| [Greece](https://calcbloc.com/greece/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `greece` | 2026, 2027 | – | 25 Dec 2026 |
 | [Latvia](https://calcbloc.com/latvia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `latvia` | 2026 | – | 21 Nov 2026 |
-| [Croatia](https://calcbloc.com/croatia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `croatia` | 2026 | 21 | 22 Nov 2026 |
-| [Estonia](https://calcbloc.com/estonia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `estonia` | 2026 | – | 21 Nov 2026 |
-| [Bulgaria](https://calcbloc.com/bulgaria/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `bulgaria` | 2026 | – | 27 Nov 2026 |
-| [Lithuania](https://calcbloc.com/lithuania/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `lithuania` | 2026 | – | 21 Nov 2026 |
+| [Croatia](https://calcbloc.com/croatia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `croatia` | 2026, 2027 | 21 | 25 Dec 2026 |
+| [Estonia](https://calcbloc.com/estonia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `estonia` | 2026, 2027 | – | 25 Dec 2026 |
+| [Bulgaria](https://calcbloc.com/bulgaria/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `bulgaria` | 2026, 2027 | – | 25 Dec 2026 |
+| [Lithuania](https://calcbloc.com/lithuania/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `lithuania` | 2026, 2027 | – | 25 Dec 2026 |
 | [Malta](https://calcbloc.com/malta/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `malta` | 2026 | – | 22 Nov 2026 |
 | [Cyprus](https://calcbloc.com/cyprus/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `cyprus` | 2026 | – | 22 Nov 2026 |
 | [Iceland](https://calcbloc.com/iceland/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `iceland` | 2026 | – | 22 Nov 2026 |
@@ -289,129 +289,129 @@ Figures can change during a tax year and are provided as published, without warr
 | [Liechtenstein](https://calcbloc.com/liechtenstein/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `liechtenstein` | 2026 | – | 22 Nov 2026 |
 | [Serbia](https://calcbloc.com/serbia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `serbia` | 2026 | – | 22 Nov 2026 |
 | [Türkiye](https://calcbloc.com/turkey/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `turkey` | 2026 | – | 27 Nov 2026 |
-| [Japan](https://calcbloc.com/japan/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `japan` | 2026 | – | 27 Nov 2026 |
-| [South Korea](https://calcbloc.com/south-korea/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `south-korea` | 2026 | – | 21 Nov 2026 |
-| [Mexico](https://calcbloc.com/mexico/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `mexico` | 2026 | – | 21 Nov 2026 |
-| [Brazil](https://calcbloc.com/brazil/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `brazil` | 2026 | – | 27 Nov 2026 |
-| [Chile](https://calcbloc.com/chile/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `chile` | 2026 | – | 22 Nov 2026 |
-| [Colombia](https://calcbloc.com/colombia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `colombia` | 2026 | – | 22 Nov 2026 |
-| [Argentina](https://calcbloc.com/argentina/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `argentina` | 2026 | – | 26 Nov 2026 |
-| [Costa Rica](https://calcbloc.com/costa-rica/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `costa-rica` | 2026 | – | 22 Nov 2026 |
-| [Saudi Arabia](https://calcbloc.com/saudi-arabia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `saudi-arabia` | 2026 | – | 22 Nov 2026 |
-| [Qatar](https://calcbloc.com/qatar/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `qatar` | 2026 | – | 22 Nov 2026 |
-| [Kuwait](https://calcbloc.com/kuwait/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `kuwait` | 2026 | – | 22 Nov 2026 |
-| [Bahrain](https://calcbloc.com/bahrain/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `bahrain` | 2026 | – | 22 Nov 2026 |
-| [Oman](https://calcbloc.com/oman/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `oman` | 2026 | – | 22 Nov 2026 |
-| [Israel](https://calcbloc.com/israel/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `israel` | 2026 | – | 22 Nov 2026 |
+| [Japan](https://calcbloc.com/japan/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `japan` | 2026, 2027 | – | 26 Dec 2026 |
+| [South Korea](https://calcbloc.com/south-korea/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `south-korea` | 2026, 2027 | – | 25 Dec 2026 |
+| [Mexico](https://calcbloc.com/mexico/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `mexico` | 2026, 2027 | – | 25 Dec 2026 |
+| [Brazil](https://calcbloc.com/brazil/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `brazil` | 2026, 2027 | – | 26 Dec 2026 |
+| [Chile](https://calcbloc.com/chile/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `chile` | 2026, 2027 | – | 25 Dec 2026 |
+| [Colombia](https://calcbloc.com/colombia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `colombia` | 2026, 2027 | – | 26 Dec 2026 |
+| [Argentina](https://calcbloc.com/argentina/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `argentina` | 2026, 2027 | – | 26 Dec 2026 |
+| [Costa Rica](https://calcbloc.com/costa-rica/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `costa-rica` | 2026, 2027 | – | 25 Dec 2026 |
+| [Saudi Arabia](https://calcbloc.com/saudi-arabia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `saudi-arabia` | 2026, 2027 | – | 25 Dec 2026 |
+| [Qatar](https://calcbloc.com/qatar/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `qatar` | 2026, 2027 | – | 26 Dec 2026 |
+| [Kuwait](https://calcbloc.com/kuwait/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `kuwait` | 2026, 2027 | – | 22 Nov 2026 |
+| [Bahrain](https://calcbloc.com/bahrain/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `bahrain` | 2026, 2027 | – | 22 Nov 2026 |
+| [Oman](https://calcbloc.com/oman/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `oman` | 2026, 2027 | – | 22 Nov 2026 |
+| [Israel](https://calcbloc.com/israel/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `israel` | 2026, 2027 | – | 26 Dec 2026 |
 | [South Africa](https://calcbloc.com/south-africa/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `south-africa` | 2026-27 | – | 22 Nov 2026 |
-| [Indonesia](https://calcbloc.com/indonesia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `indonesia` | 2026 | – | 22 Nov 2026 |
-| [China](https://calcbloc.com/china/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `china` | 2026 | – | 22 Nov 2026 |
-| [Malaysia](https://calcbloc.com/malaysia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `malaysia` | 2026 | – | 22 Nov 2026 |
-| [Thailand](https://calcbloc.com/thailand/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `thailand` | 2026 | – | 22 Nov 2026 |
-| [Vietnam](https://calcbloc.com/vietnam/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `vietnam` | 2026 | – | 22 Nov 2026 |
-| [Philippines](https://calcbloc.com/philippines/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `philippines` | 2026 | – | 26 Nov 2026 |
+| [Indonesia](https://calcbloc.com/indonesia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `indonesia` | 2026, 2027 | – | 25 Dec 2026 |
+| [China](https://calcbloc.com/china/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `china` | 2026, 2027 | – | 26 Dec 2026 |
+| [Malaysia](https://calcbloc.com/malaysia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `malaysia` | 2026, 2027 | – | 22 Nov 2026 |
+| [Thailand](https://calcbloc.com/thailand/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `thailand` | 2026, 2027 | – | 26 Dec 2026 |
+| [Vietnam](https://calcbloc.com/vietnam/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `vietnam` | 2026, 2027 | – | 26 Dec 2026 |
+| [Philippines](https://calcbloc.com/philippines/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `philippines` | 2026, 2027 | – | 26 Dec 2026 |
 | [Pakistan](https://calcbloc.com/pakistan/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `pakistan` | 2026-27 | – | 22 Nov 2026 |
 | [Bangladesh](https://calcbloc.com/bangladesh/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `bangladesh` | 2026-27 | – | 22 Nov 2026 |
 | [Sri Lanka](https://calcbloc.com/sri-lanka/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `sri-lanka` | 2026-27 | – | 26 Nov 2026 |
-| [Nepal](https://calcbloc.com/nepal/tax-tables/2083-84?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `nepal` | 2083-84 | – | 26 Nov 2026 |
+| [Nepal](https://calcbloc.com/nepal/tax-tables/2083-84?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `nepal` | 2083-84 | – | 26 Dec 2026 |
 | [Jordan](https://calcbloc.com/jordan/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `jordan` | 2026 | – | 26 Nov 2026 |
-| [Tunisia](https://calcbloc.com/tunisia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `tunisia` | 2026 | – | 26 Nov 2026 |
+| [Tunisia](https://calcbloc.com/tunisia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `tunisia` | 2026, 2027 | – | 26 Nov 2026 |
 | [Algeria](https://calcbloc.com/algeria/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `algeria` | 2026 | – | 26 Nov 2026 |
-| [Paraguay](https://calcbloc.com/paraguay/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `paraguay` | 2026 | – | 26 Nov 2026 |
-| [Bolivia](https://calcbloc.com/bolivia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `bolivia` | 2026 | – | 26 Nov 2026 |
-| [El Salvador](https://calcbloc.com/el-salvador/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `el-salvador` | 2026 | – | 26 Nov 2026 |
-| [Honduras](https://calcbloc.com/honduras/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `honduras` | 2026 | – | 26 Nov 2026 |
-| [Jamaica](https://calcbloc.com/jamaica/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `jamaica` | 2026 | – | 26 Nov 2026 |
-| [Trinidad and Tobago](https://calcbloc.com/trinidad-and-tobago/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `trinidad-and-tobago` | 2026 | – | 26 Nov 2026 |
-| [Egypt](https://calcbloc.com/egypt/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `egypt` | 2026 | – | 26 Nov 2026 |
-| [Nigeria](https://calcbloc.com/nigeria/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `nigeria` | 2026 | – | 26 Nov 2026 |
-| [Kenya](https://calcbloc.com/kenya/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `kenya` | 2026 | – | 26 Nov 2026 |
+| [Paraguay](https://calcbloc.com/paraguay/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `paraguay` | 2026 | – | 26 Dec 2026 |
+| [Bolivia](https://calcbloc.com/bolivia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `bolivia` | 2026, 2027 | – | 26 Dec 2026 |
+| [El Salvador](https://calcbloc.com/el-salvador/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `el-salvador` | 2026, 2027 | – | 26 Nov 2026 |
+| [Honduras](https://calcbloc.com/honduras/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `honduras` | 2026, 2027 | – | 26 Nov 2026 |
+| [Jamaica](https://calcbloc.com/jamaica/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `jamaica` | 2026, 2027 | – | 26 Nov 2026 |
+| [Trinidad and Tobago](https://calcbloc.com/trinidad-and-tobago/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `trinidad-and-tobago` | 2026, 2027 | – | 25 Dec 2026 |
+| [Egypt](https://calcbloc.com/egypt/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `egypt` | 2026, 2027 | – | 26 Dec 2026 |
+| [Nigeria](https://calcbloc.com/nigeria/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `nigeria` | 2026 | – | 26 Dec 2026 |
+| [Kenya](https://calcbloc.com/kenya/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `kenya` | 2026, 2027 | – | 26 Nov 2026 |
 | [Morocco](https://calcbloc.com/morocco/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `morocco` | 2026 | – | 26 Nov 2026 |
-| [Ghana](https://calcbloc.com/ghana/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `ghana` | 2026 | – | 26 Nov 2026 |
-| [Peru](https://calcbloc.com/peru/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `peru` | 2026 | – | 26 Nov 2026 |
-| [Uruguay](https://calcbloc.com/uruguay/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `uruguay` | 2026 | – | 26 Nov 2026 |
-| [Ecuador](https://calcbloc.com/ecuador/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `ecuador` | 2026 | – | 26 Nov 2026 |
-| [Panama](https://calcbloc.com/panama/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `panama` | 2026 | – | 26 Nov 2026 |
-| [Dominican Republic](https://calcbloc.com/dominican-republic/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `dominican-republic` | 2026 | – | 26 Nov 2026 |
-| [Guatemala](https://calcbloc.com/guatemala/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `guatemala` | 2026 | – | 26 Nov 2026 |
-| [Kazakhstan](https://calcbloc.com/kazakhstan/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `kazakhstan` | 2026 | – | 26 Nov 2026 |
+| [Ghana](https://calcbloc.com/ghana/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `ghana` | 2026, 2027 | – | 26 Nov 2026 |
+| [Peru](https://calcbloc.com/peru/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `peru` | 2026, 2027 | – | 26 Dec 2026 |
+| [Uruguay](https://calcbloc.com/uruguay/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `uruguay` | 2026, 2027 | – | 26 Nov 2026 |
+| [Ecuador](https://calcbloc.com/ecuador/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `ecuador` | 2026, 2027 | – | 26 Dec 2026 |
+| [Panama](https://calcbloc.com/panama/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `panama` | 2026, 2027 | – | 26 Dec 2026 |
+| [Dominican Republic](https://calcbloc.com/dominican-republic/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `dominican-republic` | 2026, 2027 | – | 26 Dec 2026 |
+| [Guatemala](https://calcbloc.com/guatemala/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `guatemala` | 2026, 2027 | – | 26 Nov 2026 |
+| [Kazakhstan](https://calcbloc.com/kazakhstan/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `kazakhstan` | 2026, 2027 | – | 25 Dec 2026 |
 | [Georgia](https://calcbloc.com/georgia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `georgia` | 2026 | – | 26 Nov 2026 |
-| [Armenia](https://calcbloc.com/armenia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `armenia` | 2026 | – | 27 Nov 2026 |
-| [Azerbaijan](https://calcbloc.com/azerbaijan/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `azerbaijan` | 2026 | – | 26 Nov 2026 |
-| [Uzbekistan](https://calcbloc.com/uzbekistan/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `uzbekistan` | 2026 | – | 26 Nov 2026 |
+| [Armenia](https://calcbloc.com/armenia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `armenia` | 2026, 2027 | – | 26 Dec 2026 |
+| [Azerbaijan](https://calcbloc.com/azerbaijan/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `azerbaijan` | 2026, 2027 | – | 26 Dec 2026 |
+| [Uzbekistan](https://calcbloc.com/uzbekistan/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `uzbekistan` | 2026, 2027 | – | 26 Dec 2026 |
 | [Russia](https://calcbloc.com/russia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `russia` | 2026 | – | 26 Nov 2026 |
-| [Tanzania](https://calcbloc.com/tanzania/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `tanzania` | 2026 | – | 26 Nov 2026 |
+| [Tanzania](https://calcbloc.com/tanzania/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `tanzania` | 2026, 2027 | – | 26 Nov 2026 |
 | [Uganda](https://calcbloc.com/uganda/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `uganda` | 2026-27 | – | 26 Nov 2026 |
-| [Rwanda](https://calcbloc.com/rwanda/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `rwanda` | 2026 | – | 26 Nov 2026 |
+| [Rwanda](https://calcbloc.com/rwanda/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `rwanda` | 2026, 2027 | – | 26 Dec 2026 |
 | [Ethiopia](https://calcbloc.com/ethiopia/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `ethiopia` | 2026-27 | – | 26 Nov 2026 |
-| [Mauritius](https://calcbloc.com/mauritius/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `mauritius` | 2026-27 | – | 26 Nov 2026 |
+| [Mauritius](https://calcbloc.com/mauritius/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `mauritius` | 2026-27 | – | 26 Dec 2026 |
 | [Botswana](https://calcbloc.com/botswana/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `botswana` | 2026-27 | – | 26 Nov 2026 |
 | [Montenegro](https://calcbloc.com/montenegro/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `montenegro` | 2026 | – | 26 Nov 2026 |
-| [North Macedonia](https://calcbloc.com/north-macedonia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `north-macedonia` | 2026 | – | 26 Nov 2026 |
-| [Albania](https://calcbloc.com/albania/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `albania` | 2026 | – | 26 Nov 2026 |
-| [Bosnia and Herzegovina](https://calcbloc.com/bosnia-and-herzegovina/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `bosnia-and-herzegovina` | 2026 | – | 26 Nov 2026 |
+| [North Macedonia](https://calcbloc.com/north-macedonia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `north-macedonia` | 2026, 2027 | – | 26 Dec 2026 |
+| [Albania](https://calcbloc.com/albania/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `albania` | 2026, 2027 | – | 26 Dec 2026 |
+| [Bosnia and Herzegovina](https://calcbloc.com/bosnia-and-herzegovina/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `bosnia-and-herzegovina` | 2026, 2027 | – | 26 Nov 2026 |
 | [Moldova](https://calcbloc.com/moldova/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `moldova` | 2026 | – | 26 Nov 2026 |
 | [Kosovo](https://calcbloc.com/kosovo/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `kosovo` | 2026 | – | 26 Nov 2026 |
-| [Andorra](https://calcbloc.com/andorra/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `andorra` | 2026 | – | 26 Nov 2026 |
-| [Monaco](https://calcbloc.com/monaco/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `monaco` | 2026 | – | 26 Nov 2026 |
-| [San Marino](https://calcbloc.com/san-marino/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `san-marino` | 2026 | – | 26 Nov 2026 |
+| [Andorra](https://calcbloc.com/andorra/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `andorra` | 2026, 2027 | – | 26 Dec 2026 |
+| [Monaco](https://calcbloc.com/monaco/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `monaco` | 2026, 2027 | – | 26 Nov 2026 |
+| [San Marino](https://calcbloc.com/san-marino/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `san-marino` | 2026, 2027 | – | 26 Nov 2026 |
 | [Hong Kong](https://calcbloc.com/hong-kong/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `hong-kong` | 2026-27 | – | 26 Nov 2026 |
-| [Taiwan](https://calcbloc.com/taiwan/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `taiwan` | 2026 | – | 26 Nov 2026 |
-| [Macao](https://calcbloc.com/macao/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `macao` | 2026 | – | 26 Nov 2026 |
-| [Cambodia](https://calcbloc.com/cambodia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `cambodia` | 2026 | – | 26 Nov 2026 |
-| [Brunei](https://calcbloc.com/brunei/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `brunei` | 2026 | – | 26 Nov 2026 |
-| [Côte d’Ivoire](https://calcbloc.com/cote-divoire/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `cote-divoire` | 2026 | – | 26 Nov 2026 |
+| [Taiwan](https://calcbloc.com/taiwan/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `taiwan` | 2026, 2027 | – | 26 Dec 2026 |
+| [Macao](https://calcbloc.com/macao/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `macao` | 2026, 2027 | – | 26 Nov 2026 |
+| [Cambodia](https://calcbloc.com/cambodia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `cambodia` | 2026, 2027 | – | 26 Nov 2026 |
+| [Brunei](https://calcbloc.com/brunei/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `brunei` | 2026, 2027 | – | 26 Dec 2026 |
+| [Côte d’Ivoire](https://calcbloc.com/cote-divoire/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `cote-divoire` | 2026 | – | 26 Dec 2026 |
 | [Senegal](https://calcbloc.com/senegal/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `senegal` | 2026 | – | 26 Nov 2026 |
 | [Cameroon](https://calcbloc.com/cameroon/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `cameroon` | 2026 | – | 26 Nov 2026 |
 | [Zambia](https://calcbloc.com/zambia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `zambia` | 2026 | – | 26 Nov 2026 |
 | [Zimbabwe](https://calcbloc.com/zimbabwe/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `zimbabwe` | 2026 | – | 26 Nov 2026 |
 | [Namibia](https://calcbloc.com/namibia/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `namibia` | 2026-27 | – | 26 Nov 2026 |
-| [Bahamas](https://calcbloc.com/bahamas/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `bahamas` | 2026 | – | 26 Nov 2026 |
-| [Barbados](https://calcbloc.com/barbados/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `barbados` | 2026 | – | 26 Nov 2026 |
-| [Belize](https://calcbloc.com/belize/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `belize` | 2026 | – | 26 Nov 2026 |
-| [Guyana](https://calcbloc.com/guyana/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `guyana` | 2026 | – | 26 Nov 2026 |
-| [Suriname](https://calcbloc.com/suriname/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `suriname` | 2026 | – | 26 Nov 2026 |
+| [Bahamas](https://calcbloc.com/bahamas/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `bahamas` | 2026, 2027 | – | 26 Nov 2026 |
+| [Barbados](https://calcbloc.com/barbados/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `barbados` | 2026, 2027 | – | 26 Nov 2026 |
+| [Belize](https://calcbloc.com/belize/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `belize` | 2026, 2027 | – | 26 Dec 2026 |
+| [Guyana](https://calcbloc.com/guyana/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `guyana` | 2026, 2027 | – | 26 Nov 2026 |
+| [Suriname](https://calcbloc.com/suriname/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `suriname` | 2026, 2027 | – | 26 Nov 2026 |
 | [Haiti](https://calcbloc.com/haiti/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `haiti` | 2026-27 | – | 26 Nov 2026 |
 | [Kyrgyzstan](https://calcbloc.com/kyrgyzstan/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `kyrgyzstan` | 2026 | – | 26 Nov 2026 |
 | [Tajikistan](https://calcbloc.com/tajikistan/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `tajikistan` | 2026 | – | 26 Nov 2026 |
 | [Maldives](https://calcbloc.com/maldives/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `maldives` | 2026 | – | 26 Nov 2026 |
-| [Bhutan](https://calcbloc.com/bhutan/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `bhutan` | 2026 | – | 27 Nov 2026 |
+| [Bhutan](https://calcbloc.com/bhutan/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `bhutan` | 2026, 2027 | – | 27 Nov 2026 |
 | [Myanmar](https://calcbloc.com/myanmar/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `myanmar` | 2026-27 | – | 26 Nov 2026 |
 | [Madagascar](https://calcbloc.com/madagascar/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `madagascar` | 2026 | – | 26 Nov 2026 |
 | [DR Congo](https://calcbloc.com/dr-congo/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `dr-congo` | 2026 | – | 26 Nov 2026 |
 | [Republic of the Congo](https://calcbloc.com/congo/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `congo` | 2026 | – | 26 Nov 2026 |
 | [Malawi](https://calcbloc.com/malawi/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `malawi` | 2026-27 | – | 26 Nov 2026 |
-| [Fiji](https://calcbloc.com/fiji/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `fiji` | 2026 | – | 26 Nov 2026 |
+| [Fiji](https://calcbloc.com/fiji/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `fiji` | 2026, 2027 | – | 26 Dec 2026 |
 | [Papua New Guinea](https://calcbloc.com/papua-new-guinea/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `papua-new-guinea` | 2026 | – | 26 Nov 2026 |
-| [Samoa](https://calcbloc.com/samoa/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `samoa` | 2026 | – | 26 Nov 2026 |
+| [Samoa](https://calcbloc.com/samoa/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `samoa` | 2026, 2027 | – | 26 Nov 2026 |
 | [Tonga](https://calcbloc.com/tonga/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `tonga` | 2026-27 | – | 26 Nov 2026 |
-| [Vanuatu](https://calcbloc.com/vanuatu/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `vanuatu` | 2026 | – | 26 Nov 2026 |
-| [Solomon Islands](https://calcbloc.com/solomon-islands/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `solomon-islands` | 2026 | – | 26 Nov 2026 |
+| [Vanuatu](https://calcbloc.com/vanuatu/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `vanuatu` | 2026, 2027 | – | 26 Nov 2026 |
+| [Solomon Islands](https://calcbloc.com/solomon-islands/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `solomon-islands` | 2026, 2027 | – | 26 Nov 2026 |
 | [Eswatini](https://calcbloc.com/eswatini/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `eswatini` | 2026-27 | – | 26 Nov 2026 |
 | [Lesotho](https://calcbloc.com/lesotho/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `lesotho` | 2026-27 | – | 26 Nov 2026 |
-| [Seychelles](https://calcbloc.com/seychelles/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `seychelles` | 2026 | – | 26 Nov 2026 |
+| [Seychelles](https://calcbloc.com/seychelles/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `seychelles` | 2026, 2027 | – | 26 Nov 2026 |
 | [Cabo Verde](https://calcbloc.com/cabo-verde/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `cabo-verde` | 2026 | – | 26 Nov 2026 |
 | [Gabon](https://calcbloc.com/gabon/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `gabon` | 2026 | – | 26 Nov 2026 |
 | [Burundi](https://calcbloc.com/burundi/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `burundi` | 2026-27 | – | 27 Nov 2026 |
 | [Djibouti](https://calcbloc.com/djibouti/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `djibouti` | 2026 | – | 26 Nov 2026 |
-| [Jersey](https://calcbloc.com/jersey/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `jersey` | 2026 | – | 26 Nov 2026 |
+| [Jersey](https://calcbloc.com/jersey/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `jersey` | 2026 | – | 26 Dec 2026 |
 | [Bermuda](https://calcbloc.com/bermuda/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `bermuda` | 2026-27 | – | 26 Nov 2026 |
-| [Cayman Islands](https://calcbloc.com/cayman-islands/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `cayman-islands` | 2026 | – | 26 Nov 2026 |
+| [Cayman Islands](https://calcbloc.com/cayman-islands/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `cayman-islands` | 2026, 2027 | – | 26 Nov 2026 |
 | [Faroe Islands](https://calcbloc.com/faroe-islands/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `faroe-islands` | 2026 | – | 27 Nov 2026 |
-| [Greenland](https://calcbloc.com/greenland/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `greenland` | 2026 | – | 27 Nov 2026 |
+| [Greenland](https://calcbloc.com/greenland/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `greenland` | 2026, 2027 | – | 26 Dec 2026 |
 | [Gibraltar](https://calcbloc.com/gibraltar/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `gibraltar` | 2026-27 | – | 27 Nov 2026 |
 | [Isle of Man](https://calcbloc.com/isle-of-man/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `isle-of-man` | 2026-27 | – | 27 Nov 2026 |
-| [Guernsey](https://calcbloc.com/guernsey/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `guernsey` | 2026 | – | 27 Nov 2026 |
-| [Antigua and Barbuda](https://calcbloc.com/antigua-and-barbuda/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `antigua-and-barbuda` | 2026 | – | 26 Nov 2026 |
-| [Saint Kitts and Nevis](https://calcbloc.com/saint-kitts-and-nevis/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `saint-kitts-and-nevis` | 2026 | – | 26 Nov 2026 |
-| [Saint Lucia](https://calcbloc.com/saint-lucia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `saint-lucia` | 2026 | – | 26 Nov 2026 |
-| [Saint Vincent and the Grenadines](https://calcbloc.com/saint-vincent-and-the-grenadines/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `saint-vincent-and-the-grenadines` | 2026 | – | 26 Nov 2026 |
-| [Dominica](https://calcbloc.com/dominica/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `dominica` | 2026 | – | 26 Nov 2026 |
-| [Grenada](https://calcbloc.com/grenada/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `grenada` | 2026 | – | 27 Nov 2026 |
-| [Aruba](https://calcbloc.com/aruba/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `aruba` | 2026 | – | 27 Nov 2026 |
+| [Guernsey](https://calcbloc.com/guernsey/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `guernsey` | 2026 | – | 26 Dec 2026 |
+| [Antigua and Barbuda](https://calcbloc.com/antigua-and-barbuda/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `antigua-and-barbuda` | 2026, 2027 | – | 26 Nov 2026 |
+| [Saint Kitts and Nevis](https://calcbloc.com/saint-kitts-and-nevis/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `saint-kitts-and-nevis` | 2026, 2027 | – | 26 Dec 2026 |
+| [Saint Lucia](https://calcbloc.com/saint-lucia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `saint-lucia` | 2026, 2027 | – | 26 Nov 2026 |
+| [Saint Vincent and the Grenadines](https://calcbloc.com/saint-vincent-and-the-grenadines/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `saint-vincent-and-the-grenadines` | 2026, 2027 | – | 25 Dec 2026 |
+| [Dominica](https://calcbloc.com/dominica/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `dominica` | 2026, 2027 | – | 26 Nov 2026 |
+| [Grenada](https://calcbloc.com/grenada/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `grenada` | 2026, 2027 | – | 25 Dec 2026 |
+| [Aruba](https://calcbloc.com/aruba/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `aruba` | 2026, 2027 | – | 26 Dec 2026 |
 | [Curaçao](https://calcbloc.com/curacao/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `curacao` | 2026 | – | 27 Nov 2026 |
 | [Belarus](https://calcbloc.com/belarus/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `belarus` | 2026 | – | 26 Nov 2026 |
-| [Cuba](https://calcbloc.com/cuba/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `cuba` | 2026 | – | 26 Nov 2026 |
+| [Cuba](https://calcbloc.com/cuba/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `cuba` | 2026 | – | 26 Dec 2026 |
 | [Nicaragua](https://calcbloc.com/nicaragua/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `nicaragua` | 2026 | – | 27 Nov 2026 |
 | [Turkmenistan](https://calcbloc.com/turkmenistan/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `turkmenistan` | 2026 | – | 27 Nov 2026 |
 | [Timor-Leste](https://calcbloc.com/timor-leste/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `timor-leste` | 2026 | – | 27 Nov 2026 |
@@ -421,28 +421,28 @@ Figures can change during a tax year and are provided as published, without warr
 | [Mali](https://calcbloc.com/mali/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `mali` | 2026 | – | 26 Nov 2026 |
 | [Niger](https://calcbloc.com/niger/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `niger` | 2026 | – | 26 Nov 2026 |
 | [Sierra Leone](https://calcbloc.com/sierra-leone/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `sierra-leone` | 2026 | – | 26 Nov 2026 |
-| [Liberia](https://calcbloc.com/liberia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `liberia` | 2026 | – | 27 Nov 2026 |
+| [Liberia](https://calcbloc.com/liberia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `liberia` | 2026, 2027 | – | 27 Nov 2026 |
 | [Guinea](https://calcbloc.com/guinea/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `guinea` | 2026 | – | 27 Nov 2026 |
 | [The Gambia](https://calcbloc.com/gambia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `gambia` | 2026 | – | 27 Nov 2026 |
-| [Somalia](https://calcbloc.com/somalia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `somalia` | 2026 | – | 27 Nov 2026 |
+| [Somalia](https://calcbloc.com/somalia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `somalia` | 2026, 2027 | – | 27 Nov 2026 |
 | [Palestine](https://calcbloc.com/palestine/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `palestine` | 2026 | – | 27 Nov 2026 |
 | [Laos](https://calcbloc.com/laos/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `laos` | 2026 | – | 27 Nov 2026 |
-| [Kiribati](https://calcbloc.com/kiribati/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `kiribati` | 2026 | – | 26 Nov 2026 |
+| [Kiribati](https://calcbloc.com/kiribati/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `kiribati` | 2026, 2027 | – | 26 Nov 2026 |
 | [Marshall Islands](https://calcbloc.com/marshall-islands/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `marshall-islands` | 2026-27 | – | 26 Nov 2026 |
-| [Micronesia](https://calcbloc.com/micronesia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `micronesia` | 2026 | – | 27 Nov 2026 |
-| [Palau](https://calcbloc.com/palau/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `palau` | 2026 | – | 27 Nov 2026 |
+| [Micronesia](https://calcbloc.com/micronesia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `micronesia` | 2026, 2027 | – | 27 Nov 2026 |
+| [Palau](https://calcbloc.com/palau/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `palau` | 2026, 2027 | – | 27 Nov 2026 |
 | [Nauru](https://calcbloc.com/nauru/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `nauru` | 2026-27 | – | 27 Nov 2026 |
-| [Tuvalu](https://calcbloc.com/tuvalu/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `tuvalu` | 2026 | – | 27 Nov 2026 |
-| [Cook Islands](https://calcbloc.com/cook-islands/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `cook-islands` | 2026 | – | 27 Nov 2026 |
+| [Tuvalu](https://calcbloc.com/tuvalu/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `tuvalu` | 2026, 2027 | – | 27 Nov 2026 |
+| [Cook Islands](https://calcbloc.com/cook-islands/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `cook-islands` | 2026, 2027 | – | 27 Nov 2026 |
 | [Niue](https://calcbloc.com/niue/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `niue` | 2026-27 | – | 27 Nov 2026 |
-| [Puerto Rico](https://calcbloc.com/puerto-rico/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `puerto-rico` | 2026 | – | 27 Nov 2026 |
-| [US Virgin Islands](https://calcbloc.com/us-virgin-islands/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `us-virgin-islands` | 2026 | – | 27 Nov 2026 |
-| [Guam](https://calcbloc.com/guam/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `guam` | 2026 | – | 27 Nov 2026 |
-| [British Virgin Islands](https://calcbloc.com/british-virgin-islands/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `british-virgin-islands` | 2026 | – | 26 Nov 2026 |
-| [Turks and Caicos Islands](https://calcbloc.com/turks-and-caicos-islands/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `turks-and-caicos-islands` | 2026 | – | 27 Nov 2026 |
-| [Anguilla](https://calcbloc.com/anguilla/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `anguilla` | 2026 | – | 27 Nov 2026 |
-| [New Caledonia](https://calcbloc.com/new-caledonia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `new-caledonia` | 2026 | – | 27 Nov 2026 |
-| [French Polynesia](https://calcbloc.com/french-polynesia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `french-polynesia` | 2026 | – | 27 Nov 2026 |
+| [Puerto Rico](https://calcbloc.com/puerto-rico/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `puerto-rico` | 2026, 2027 | – | 25 Dec 2026 |
+| [US Virgin Islands](https://calcbloc.com/us-virgin-islands/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `us-virgin-islands` | 2026, 2027 | – | 26 Dec 2026 |
+| [Guam](https://calcbloc.com/guam/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `guam` | 2026, 2027 | – | 25 Dec 2026 |
+| [British Virgin Islands](https://calcbloc.com/british-virgin-islands/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `british-virgin-islands` | 2026, 2027 | – | 26 Nov 2026 |
+| [Turks and Caicos Islands](https://calcbloc.com/turks-and-caicos-islands/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `turks-and-caicos-islands` | 2026, 2027 | – | 27 Nov 2026 |
+| [Anguilla](https://calcbloc.com/anguilla/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `anguilla` | 2026, 2027 | – | 26 Dec 2026 |
+| [New Caledonia](https://calcbloc.com/new-caledonia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `new-caledonia` | 2026, 2027 | – | 27 Nov 2026 |
+| [French Polynesia](https://calcbloc.com/french-polynesia/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `french-polynesia` | 2026, 2027 | – | 27 Nov 2026 |
 | [Mauritania](https://calcbloc.com/mauritania/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `mauritania` | 2026 | – | 26 Nov 2026 |
 | [Chad](https://calcbloc.com/chad/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `chad` | 2026 | – | 26 Nov 2026 |
 | [Central African Republic](https://calcbloc.com/central-african-republic/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `central-african-republic` | 2026 | – | 27 Nov 2026 |
@@ -451,22 +451,22 @@ Figures can change during a tax year and are provided as published, without warr
 | [Guinea-Bissau](https://calcbloc.com/guinea-bissau/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `guinea-bissau` | 2026 | – | 27 Nov 2026 |
 | [Sudan](https://calcbloc.com/sudan/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `sudan` | 2026 | – | 27 Nov 2026 |
 | [Angola](https://calcbloc.com/angola/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `angola` | 2026 | – | 27 Nov 2026 |
-| [Mozambique](https://calcbloc.com/mozambique/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `mozambique` | 2026 | – | 27 Nov 2026 |
-| [French Southern Territories](https://calcbloc.com/french-southern-territories/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `french-southern-territories` | 2026 | – | 27 Nov 2026 |
-| [Pitcairn Islands](https://calcbloc.com/pitcairn-islands/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `pitcairn-islands` | 2026 | – | 27 Nov 2026 |
-| [American Samoa](https://calcbloc.com/american-samoa/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `american-samoa` | 2026 | – | 27 Nov 2026 |
-| [Northern Mariana Islands](https://calcbloc.com/northern-mariana-islands/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `northern-mariana-islands` | 2026 | – | 27 Nov 2026 |
-| [Montserrat](https://calcbloc.com/montserrat/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `montserrat` | 2026 | – | 27 Nov 2026 |
-| [Falkland Islands](https://calcbloc.com/falkland-islands/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `falkland-islands` | 2026 | – | 27 Nov 2026 |
+| [Mozambique](https://calcbloc.com/mozambique/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `mozambique` | 2026, 2027 | – | 27 Nov 2026 |
+| [French Southern Territories](https://calcbloc.com/french-southern-territories/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `french-southern-territories` | 2026, 2027 | – | 27 Nov 2026 |
+| [Pitcairn Islands](https://calcbloc.com/pitcairn-islands/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `pitcairn-islands` | 2026, 2027 | – | 27 Nov 2026 |
+| [American Samoa](https://calcbloc.com/american-samoa/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `american-samoa` | 2026, 2027 | – | 26 Dec 2026 |
+| [Northern Mariana Islands](https://calcbloc.com/northern-mariana-islands/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `northern-mariana-islands` | 2026, 2027 | – | 25 Dec 2026 |
+| [Montserrat](https://calcbloc.com/montserrat/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `montserrat` | 2026, 2027 | – | 27 Nov 2026 |
+| [Falkland Islands](https://calcbloc.com/falkland-islands/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `falkland-islands` | 2026, 2027 | – | 26 Dec 2026 |
 | [Saint Helena](https://calcbloc.com/saint-helena/tax-tables/2026-27?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `saint-helena` | 2026-27 | – | 27 Nov 2026 |
-| [Sint Maarten](https://calcbloc.com/sint-maarten/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `sint-maarten` | 2026 | – | 27 Nov 2026 |
+| [Sint Maarten](https://calcbloc.com/sint-maarten/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `sint-maarten` | 2026, 2027 | – | 26 Dec 2026 |
 | [Caribbean Netherlands](https://calcbloc.com/caribbean-netherlands/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `caribbean-netherlands` | 2026 | – | 27 Nov 2026 |
-| [Saint-Barthélemy](https://calcbloc.com/saint-barthelemy/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `saint-barthelemy` | 2026 | – | 27 Nov 2026 |
-| [Saint-Martin](https://calcbloc.com/saint-martin/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `saint-martin` | 2026 | – | 27 Nov 2026 |
-| [Saint Pierre and Miquelon](https://calcbloc.com/saint-pierre-and-miquelon/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `saint-pierre-and-miquelon` | 2026 | – | 27 Nov 2026 |
-| [Wallis and Futuna](https://calcbloc.com/wallis-and-futuna/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `wallis-and-futuna` | 2026 | – | 27 Nov 2026 |
+| [Saint-Barthélemy](https://calcbloc.com/saint-barthelemy/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `saint-barthelemy` | 2026, 2027 | – | 27 Nov 2026 |
+| [Saint-Martin](https://calcbloc.com/saint-martin/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `saint-martin` | 2026, 2027 | – | 27 Nov 2026 |
+| [Saint Pierre and Miquelon](https://calcbloc.com/saint-pierre-and-miquelon/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `saint-pierre-and-miquelon` | 2026, 2027 | – | 27 Nov 2026 |
+| [Wallis and Futuna](https://calcbloc.com/wallis-and-futuna/tax-tables/2026?utm_source=calcbloc-js&utm_medium=readme&utm_campaign=itmarkerz-oss) | `wallis-and-futuna` | 2026, 2027 | – | 27 Nov 2026 |
 
-217 countries, generated from the bundled `manifest.json` (data of 27 Nov 2026). **Regions** is the number of regional tables (states, provinces, cantons, nations...) bundled for the country; `listCountries()` returns their codes and names.
+217 countries, generated from the bundled `manifest.json` (data of 26 Dec 2026). **Regions** is the number of regional tables (states, provinces, cantons, nations...) bundled for the country; `listCountries()` returns their codes and names.
 
 In preparation: Belgium.
 <!-- coverage:end -->

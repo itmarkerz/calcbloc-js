@@ -376,7 +376,7 @@ export interface CalculationParams {
   country: string;
   /** Annual salary in the country's currency (India net-salary: annual CTC). */
   salary: number;
-  /** "latest" (default) or the current tax year; calculations use the current year only. */
+  /** "latest" (default) or a year in the country's `calculation_years` (`countries()`), e.g. "2026" or "2027". */
   year?: string;
   /**
    * Region code where the country has regions (US state, Canadian province, UK nation...). Required for take-home
